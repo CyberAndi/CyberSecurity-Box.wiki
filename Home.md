@@ -134,6 +134,6 @@ For more Information in german visit https://www.cyberandi.de/Smarthome
 <p>
 <img src="https://user-images.githubusercontent.com/46010442/127318114-cdc092ff-495f-4506-9140-def8ce9f400d.png">Software Update</img>
 <p>
-![Networks](https://user-images.githubusercontent.com/46010442/127338589-44965886-2807-46b0-95e1-2fd3c43af673.jpg)
+<img src="https://user-images.githubusercontent.com/46010442/127338589-44965886-2807-46b0-95e1-2fd3c43af673.jpg">Network</img>
 
 for more Information in german visit: [https://www.cyberandi.de/SmartHome](https://www.cyberandi.de/SmartHome)
