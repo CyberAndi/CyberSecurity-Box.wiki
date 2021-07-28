@@ -122,12 +122,12 @@ For more Information in german visit https://www.cyberandi.de/Smarthome
 <p>
 <h3>Screenshots</h3>
 <p>
-![Log-In Page](https://user-images.githubusercontent.com/46010442/127315754-5aeb4e22-8b65-44ad-8566-95d280ba03e7.png)
+<img src="https://user-images.githubusercontent.com/46010442/127315754-5aeb4e22-8b65-44ad-8566-95d280ba03e7.png">Log_In</img>
 <p>
-![Overview](https://user-images.githubusercontent.com/46010442/127315881-16fe8b4b-63d6-4298-8512-de48602dc12f.jpg)
+<img src="https://user-images.githubusercontent.com/46010442/127315881-16fe8b4b-63d6-4298-8512-de48602dc12f.jpg">Overview</img>
 <p>
-!Pop-Up Box](https://user-images.githubusercontent.com/46010442/127318088-e18112bc-be15-4f92-aa71-e997ee519da8.png)
+<img src="https://user-images.githubusercontent.com/46010442/127318088-e18112bc-be15-4f92-aa71-e997ee519da8.png">Pop-Up</img>
 <p>
-![Software Update](https://user-images.githubusercontent.com/46010442/127318114-cdc092ff-495f-4506-9140-def8ce9f400d.png)
+<img src="https://user-images.githubusercontent.com/46010442/127318114-cdc092ff-495f-4506-9140-def8ce9f400d.png">Software Update</img>
 
 for more Information in german visit: [https://www.cyberandi.de/SmartHome](https://www.cyberandi.de/SmartHome)
