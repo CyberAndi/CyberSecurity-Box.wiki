@@ -19,15 +19,15 @@
 [newpassword]</code></pre>
   Bitte notiere es Dir an einer sicheren Stelle. <i><b>newpassword</b></i>.<br>
   <br>
-  Kopiere jetzt den Code von <b><a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor_unbound_openwrt.txt" target="_blank">https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor_unbound_openwrt.txt</a></b> und f&uuml;ge ihn in ssh/putty ein. <br> <br> Jetzt erscheinen einige Fragen zu Deinem Netzwerk und Deinen Ger&auml;ten. <b>Achtung: Alle Parameter werden ben&ouml;tigt !!</b>.
+  Kopiere jetzt den Code von <b><a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor_unbound_openwrt.txt" target="_blank">https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor_unbound_openwrt.txt</a></b> und f&uuml;ge ihn in ssh/putty ein. <br> <br> Jetzt erscheinen einige Fragen zu Deinem Netzwerk und Deinen Ger&auml;ten.  <b>Achtung: Alle Parameter werden ben&ouml;tigt !!</b>.
   <p>
  <img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=489px></img>
   <p>
    Nach dem Reboot hast Du folgende Netzwerke angelegt:<br><br>
     <ul>
-    <li><b>REPEATER</b> f&uuml;r interne Kommunication zwischen Router und Repeater f&uuml;r alle oben angelegten Netzwerke.</li>
+    <li><b>REPEATER</b> f&uuml;r interne Kommunikation zwischen Router und Repeater auf allen oben angelegten Netzwerken.</li>
       <li><b>VOICE</b> f&uuml;r Amazon Alexa, Google Assistent oder andere Spachassistenten</li>
-  <li><b>CONTROL</b> f&uuml;r IR/RF-Controlling wie z. B. Logitech Harmony, Broadlink etc. </li> 
+  <li><b>CONTROL</b> f&uuml;r IR/RF-Steuerung wie z. B. Logitech Harmony, Broadlink etc. </li> 
     <li><b>HCONTROL</b> f&uuml;r Homeautomation oder Smarthome (Heizung, Klimaanlagen, T&uuml;r-, Fenster-Kontakte, smarte Stromschalter etc.)</li>
     <li><b>ENTERTAIN</b> f&uuml;r TVs, PlayStation, X-Box, Mediaplayer, DVD-Player und BlueRay-Player etc.</li>
     <li><b>DMZ</b> f&uuml;r NAS, Netzwerk-Festplatten, PLEX-Server, UPNP/DLNA-Servers, Datenbank-Server, Mail-Server und Web-Server etc.</li>
@@ -35,14 +35,14 @@
     <li><b>GUEST</b> nur f&uuml;r Deine G&auml;ste</li>
   </ul><br>
   Alle WLAN-Netze haben folgendes WiFi-Passwort/-Key: <i><b>Cyber,Sec9ox</b></i><br><br>
-  Alle diese separaten Subnetze haben ein eigenes <b>VLAN (Virtuelles LAN)</b>, welches jeweils einen eigenen Ethernet-Port am Router haben. Die VLAN-IDs liegen jewiels zwischen <b>VLAN_ID 101</> und <b>VLAN_ID 106</b>. 
+  Alle diese separaten Subnetze haben ein eigenes <b>VLAN (Virtuelles LAN)</b>, welches jeweils einen eigenen Ethernet-Port am Router besitzen. Die VLAN-IDs liegen jeweils zwischen <b>VLAN_ID 101</> und <b>VLAN_ID 106</b>. 
   <p>
   Die passenden Screenshots befinden sich <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/README.md#screenshots">hier</a>. 
   </li>
   
   <li><h3>Installation CyberSecurityBox (RasPi) - Alternative 2</h3>
   Als erstes braucht mman einen Raspberry Pi 3b oder 4 und eine Micro-SD-Card mit midestens 8 GByte Speicherplatz.
-  Daf&uuml;r nehmen wir das passende <b><a href="https://www.raspberrypi.org/downloads/raspbian/" target="_blank">Raspbian-SD-Card-Image</a></b> oder die DaTei <b>CyberSecurityBox_2.img</b>. diese ist ein  Pi-Hole, UnBound and torrc Image welches sofort nutzbar ist.
+  Daf&uuml;r nehmen wir das passende <b><a href="https://www.raspberrypi.org/downloads/raspbian/" target="_blank">Raspbian-SD-Card-Image</a></b> oder die DaTei <b>CyberSecurityBox_2.img</b>. diese ist ein  Pi-Hole, UnBound und torrc Image welches sofort nutzbar ist.
   <br>Schreibe eines der beiden genannten Images mit <b><a href="https://www.balena.io/etcher/" target="_blank">balenaEtcher</a></b> auf die SD-Karte. <br>Stecke die SD-Card in den RasPi. Und benutze SSH oder Putty f&uuml;r die Installation und tippe folgenden Code ein:.<br><br>
   <pre><code>ssh [ip-address of RasPi]</code></pre>
   User: <i><b>pi</b></i>
@@ -71,9 +71,9 @@ curl -sSL https://install.pi-hole.net | bash</code></pre>
     <li>
     <h4><a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz</a></h4> enth&auml;lt eine White- und Blacklist (Werbug und Malware). <b> f&uuml; Pi-Hole 4 und fr&uuml;her.</b></li>
     <li>
-    <h4>The <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_2018-12-20_.tar.gz</a></h4> inludes White- and Blacklist (Advertisement, Maleware, Tracking and Porn).<b> Until Pi-Hole 4 and smaller</b></li>
+    <h4>Unter <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_2018-12-20_.tar.gz</a></h4> sind White- und Blacklist (Werbung, Malware, Tracking und Porn).<b> F&uuml;r Pi-Hole 4 und fr&uuml;her</b></li>
     <li>
-    <h4>The Pi-Hole 4 <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/regex.list" target="_blank">regex.list</a></h4> includes Blacklist (Advertisment, Maleware, Tracking and Porn) with over 40% blocking rate.<br> In pi-hole-teleporter_2020-06-07_09-38-48.tar.gz is this included for Pi-Hole5.
+    <h4>F&uuml;r Pi-Hole 4 mit <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/regex.list" target="_blank">regex.list</a></h4> enth&auml;lt Blacklist (Werbung, Malware, Tracking und Porn) mit &uuml;ber 40% Sperrrate.<br> In der Datei pi-hole-teleporter_2020-06-07_09-38-48.tar.gz ist dise REGEX-Liste f&uuml;r Pi-Hole5.
   <pre><code>service pihole-FTL stop
 service unbound stop
 service privoxy stop
@@ -108,16 +108,16 @@ service pihole-FTL start</code></pre>
    </li>
   </ul>
   
-  <li><h3>(optional) Configuration of the AVM FRITZ!Box with Presets for Security and Port-List - Option for Alternative 2 Pi_Hole</h3>
-<h4>This <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/master/CyberSecurityBox.zip" target="_blank">zip-File</a></h4> includes a AVM FRITZ!Box-Export-File for FRITZ OS 6.80 and above. It includes Firewall-Rules for Amazon Alexa/Echo, Google Assistens, NAS, MS-Servers etc.<br>
+  <li><h3>(optional) Konfiguration auf einer AVM FRITZ!Box mit passendem Einstellungem f&uuml;r IT-Sicherheit und Port-Listen - Option f&uuml;r Alternative 2 Pi_Hole</h3>
+<h4><a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/master/CyberSecurityBox.zip" target="_blank">zip-File</a></h4> beinhaltet ein AVM FRITZ!Box-Export f&uuml;r FRITZ OS 6.80 und neuer. Dieser beinhaltet Firewall-Regeln f&uuml;r Amazon Alexa/Echo, Google Assistent, NAS, MS-Servers etc.<br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/Schema.PNG" width="450px"></img>
   </li></ol>
 </ul></p>
 <p>
-For more Information in german visit https://www.cyberandi.de/Smarthome
+F&uuml;r mehr Informationen besuche <a href="https://www.cyberandi.de/Smarthome">https://www.cyberandi.de/Smarthome</a>
 </p>
 <hr>
-<center>Contact: <a href="mailto:cyberandi@outlook.de">cyberandi@outlook.de</a> - Website: <a href="https://www.cyberandi.de" target="_blank">https://www.cyberandi.de</a></center>
+<center>Contact: <a href="mailto:cyberandi@outlook.de">cyberandi@outlook.de</a> - Webseite: <a href="https://www.cyberandi.de" target="_blank">https://www.cyberandi.de</a></center>
 </hr>
 <p>
 <p>
