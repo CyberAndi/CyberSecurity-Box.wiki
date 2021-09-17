@@ -37,7 +37,7 @@
   Alle WLAN-Netze haben folgendes WiFi-Passwort/-Key: <i><b>Cyber,Sec9ox</b></i><br><br>
   Alle diese separaten Subnetze haben ein eigenes <b>VLAN (Virtuelles LAN)</b>, welches jeweils einen eigenen Ethernet-Port am Router besitzen. Die VLAN-IDs liegen jeweils zwischen <b>VLAN_ID 101</b> und <b>VLAN_ID 106</b>. 
   <p>
-  Die passenden Screenshots befinden sich <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/README.md#screenshots">hier</a>. 
+  Die passenden Screenshots befinden sich <a href="https://github.com/CyberAndi/CyberSecurity-Box/wiki/Deutsch#screenshots">hier</a>. 
   </li>
   
   <li><h3>Installation CyberSecurityBox (RasPi) - Alternative 2</h3>
