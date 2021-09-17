@@ -7,7 +7,7 @@
   Lade zuerst den <b><a href="https://brave.com/download/" target="_blank">Brave-Browser</a></b> von der <a href="https://brave.com/" target="_blank">Brave-Website</a> 
 <p>
 <ul><ol><li><h3>Installation auf einem OpenWRT-Router(Fritz!Box, TP-Link etc.)  - Alternative 1</h3>
-  Gehe zur <a href="https://openwrt.org/" target="_blank"> OpenWRT-Projekt-Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> f&uuml;r Deines Routermodels runter.<br>
+  Gehe zur <a href="https://openwrt.org/" target="_blank"> OpenWRT-Projekt-Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> Deines Routermodels runter.<br>
   Nach dem Flashen der Firmware benutze SSH oder <a href="https://www.putty.org/">Putty</a> f&uuml;r die Installation und tippe die folgenden Zeilen ein.<br><br>
   <pre><code>ssh [ip-address of OpenWRT]</code></pre>
   User: <i><b>root</b></i>
@@ -19,7 +19,7 @@
 [newpassword]</code></pre>
   Bitte notiere es Dir an einer sicheren Stelle. <i><b>newpassword</b></i>.<br>
   <br>
-  Kopiere jetzt den Code von <b><a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor_unbound_openwrt.txt" target="_blank">https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor_unbound_openwrt.txt</a></b> und f&uuml;ge ihn in ssh/putty ein. <br> <br> Jetzt erscheinen einige fragen zu Deinem Netzwerk und Deinen Geräten. <b>Achtung: Alle Parameter werden ben&ouml;tigt !!</b>.
+  Kopiere jetzt den Code von <b><a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor_unbound_openwrt.txt" target="_blank">https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor_unbound_openwrt.txt</a></b> und f&uuml;ge ihn in ssh/putty ein. <br> <br> Jetzt erscheinen einige Fragen zu Deinem Netzwerk und Deinen Ger&auml;ten. <b>Achtung: Alle Parameter werden ben&ouml;tigt !!</b>.
   <p>
  <img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=489px></img>
   <p>
