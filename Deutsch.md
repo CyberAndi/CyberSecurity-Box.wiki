@@ -31,7 +31,7 @@
     <li><b>HCONTROL</b> f&uuml;r Homeautomation oder Smarthome (Heizung, Klimaanlagen, T&uuml;r-, Fenster-Kontakte, smarte Stromschalter etc.)</li>
     <li><b>ENTERTAIN</b> f&uuml;r TVs, PlayStation, X-Box, Mediaplayer, DVD-Player und BlueRay-Player etc.</li>
     <li><b>DMZ</b> f&uuml;r NAS, Netzwerk-Festplatten, PLEX-Server, UPNP/DLNA-Servers, Datenbank-Server, Mail-Server und Web-Server etc.</li>
-    <li><b>INET</b> f&uuml;r Clients/PCs mit Zugang zum .onion- und Tor-Networks</li>
+    <li><b>INET</b> f&uuml;r Clients/PCs mit Zugang zum .onion- und Tor-Netzwerk</li>
     <li><b>GUEST</b> nur f&uuml;r Deine G&auml;ste</li>
   </ul><br>
   Alle WLAN-Netze haben folgendes WiFi-Passwort/-Key: <i><b>Cyber,Sec9ox</b></i><br><br>
