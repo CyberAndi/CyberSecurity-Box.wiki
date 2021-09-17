@@ -1,14 +1,14 @@
 # CyberSecurity-Box WiKi
-<h3>Welcome to the CyberSecurity-Box wiki!</h3>
+<h3>Willkommen beim CyberSecurity-Box Wiki!</h3>
 
 <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/Version2/CyberSecurityBox.jpg" alt="Logo" width="300px"> </img>
 
 <p>
-  Lade zuerst den <b><a href="https://brave.com/download/" target="_blank">Brave-Browser</a></b> von der Seite <a href="https://brave.com/" target="_blank">Brave-Website</a> 
+  Lade zuerst den <b><a href="https://brave.com/download/" target="_blank">Brave-Browser</a></b> von der <a href="https://brave.com/" target="_blank">Brave-Website</a> 
 <p>
 <ul><ol><li><h3>Installation auf einem OpenWRT-Router(Fritz!Box, TP-Link etc.)  - Alternative 1</h3>
-  Gehe zu <a href="https://openwrt.org/" target="_blank"> OpenWRT-Project-Page</a> und lade <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> f&uuml;r Dein Routermodel runter.<br>
-  Nach dem Flashen der Firmware benutze SSH oder Putty f&uuml;r die Installation und tippe den folgende Zeilen ein.<br><br>
+  Gehe zur <a href="https://openwrt.org/" target="_blank"> OpenWRT-Projekt-Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> f&uuml;r Deines Routermodels runter.<br>
+  Nach dem Flashen der Firmware benutze SSH oder <a href="https://www.putty.org/">Putty</a> f&uuml;r die Installation und tippe die folgenden Zeilen ein.<br><br>
   <pre><code>ssh [ip-address of OpenWRT]</code></pre>
   User: <i><b>root</b></i>
   <br>
@@ -25,52 +25,51 @@
   <p>
    Nach dem Reboot hast Du folgende Netzwerke angelegt:<br><br>
     <ul>
-    <li><b>REPEATER</b> f&uuml;r interne Kommunication zwischen Router und Repeater f&uuml;r alle oben angeleten Netzwerke.</li>
+    <li><b>REPEATER</b> f&uuml;r interne Kommunication zwischen Router und Repeater f&uuml;r alle oben angelegten Netzwerke.</li>
       <li><b>VOICE</b> f&uuml;r Amazon Alexa, Google Assistent oder andere Spachassistenten</li>
   <li><b>CONTROL</b> f&uuml;r IR/RF-Controlling wie z. B. Logitech Harmony, Broadlink etc. </li> 
-    <li><b>HCONTROL</b> f&uuml;r Homeautomation oder Smarthome (Heating, Cooling, Dor-, Window-Contacts, Power-Switches etc.)</li>
+    <li><b>HCONTROL</b> f&uuml;r Homeautomation oder Smarthome (Heizung, Klimaanlagen, T&uuml;r-, Fenster-Kontakte, smarte Stromschalter etc.)</li>
     <li><b>ENTERTAIN</b> f&uuml;r TVs, PlayStation, X-Box, Mediaplayer, DVD-Player und BlueRay-Player etc.</li>
-    <li><b>DMZ</b> f&uuml;r NAS, Network Storage, PLEX-Server, UPNP/DLNA-Servers, Database-Servers, Mail-Server und Web-Server etc.</li>
+    <li><b>DMZ</b> f&uuml;r NAS, Netzwerk-Festplatten, PLEX-Server, UPNP/DLNA-Servers, Datenbank-Server, Mail-Server und Web-Server etc.</li>
     <li><b>INET</b> f&uuml;r Clients/PCs mit Zugang zum .onion- und Tor-Networks</li>
     <li><b>GUEST</b> nur f&uuml;r Deine G&auml;ste</li>
   </ul><br>
-  All of this have the WiFi-Password/-Key: <i><b>Cyber,Sec9ox</b></i><br><br>
-  For each of this separated Networks you will have a <b>VLAN</b> on the Switch-/Output-Ethernet-Ports of the Router between <b>VLAN_ID 101</b> and <b>VLAN_ID 106</b>.
+  Alle WLAN-Netze haben folgendes WiFi-Passwort/-Key: <i><b>Cyber,Sec9ox</b></i><br><br>
+  Alle diese separaten Subnetze haben ein eigenes <b>VLAN (Virtuelles LAN)</b>, welches jeweils einen eigenen Ethernet-Port am Router haben. Die VLAN-IDs liegen jewiels zwischen <b>VLAN_ID 101</> und <b>VLAN_ID 106</b>. 
   <p>
-  You will find the Screenshots <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/README.md#screenshots">here</a>. 
+  Die passenden Screenshots befinden sich <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/README.md#screenshots">hier</a>. 
   </li>
   
   <li><h3>Installation CyberSecurityBox (RasPi) - Alternative 2</h3>
-  You need a Raspberry Pi and a SD-Card with 8 GByte or more.
-  Use a blank <b><a href="https://www.raspberrypi.org/downloads/raspbian/" target="_blank">Raspbian-SD-Card-Image</a></b> or 
-  <b>CyberSecurityBox_2.img</b> is the Pi-Hole, UnBound and torrc with a ready-to-use Image.
-  <br>Install one of this with <b><a href="https://www.balena.io/etcher/" target="_blank">balenaEtcher</a></b> on a SD-Card. <br>Insert the SD-Card in the RasPi. And use SSH or Putty for Installation and type the following code.<br><br>
+  Als erstes braucht mman einen Raspberry Pi 3b oder 4 und eine Micro-SD-Card mit midestens 8 GByte Speicherplatz.
+  Daf&uuml;r nehmen wir das passende <b><a href="https://www.raspberrypi.org/downloads/raspbian/" target="_blank">Raspbian-SD-Card-Image</a></b> oder die DaTei <b>CyberSecurityBox_2.img</b>. diese ist ein  Pi-Hole, UnBound and torrc Image welches sofort nutzbar ist.
+  <br>Schreibe eines der beiden genannten Images mit <b><a href="https://www.balena.io/etcher/" target="_blank">balenaEtcher</a></b> auf die SD-Karte. <br>Stecke die SD-Card in den RasPi. Und benutze SSH oder Putty f&uuml;r die Installation und tippe folgenden Code ein:.<br><br>
   <pre><code>ssh [ip-address of RasPi]</code></pre>
   User: <i><b>pi</b></i>
   <br>
   Password: <i><b>raspberry</b></i><br><br>
-  Change the Password with<br><br>
+  &Auml;ndere das Passwort mit dem Befehl:<br><br>
   <pre><code>passwd
 [newpassword]
 [newpassword]</code></pre>
-  Don´t forget to note the <i><b>newpassword</b></i>.<br>
-  <br>
+  Bitte das ge&auml;nderte <i><b>newpassword</b></i> sicher notieren.<br>
+  <br>Jetz mit folgenden Text weitertippen:<br>
   <pre><code>sudo su
 apt-get update
 apt-get upgrade -y</code></pre>
   <ul>
     <li>
-<h4>Type for Installation</h4>
+<h4>Tippe zur Installation</h4>
      <pre><code>apt-get install tor unbound privoxy ntopng postfix iptables-persistent netfilter-persistent -y
 curl -sSL https://install.pi-hole.net | bash</code></pre>
-     and follow the messages on the screen.<br>
+     und folge den Anweisungen am Bildschirm.<br>
     </li>
     <li>
-    <h4>The <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/pi-hole-teleporter_2020-06-07_09-38-48.tar.gz" target="_blank">pi-hole-teleporter_2020-06-07_09-38-48.tar.gz</a></h4>
-      Is the newest Version with <b>PiHole 5.0 and DataBase Support</b>. It includes the Porn-, Ad- and Tracking-Blocking.
+    <h4>Die Datei <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/pi-hole-teleporter_2020-06-07_09-38-48.tar.gz" target="_blank">pi-hole-teleporter_2020-06-07_09-38-48.tar.gz</a></h4>
+      ist die neuste Version mit <b>PiHole 5.0 und Datenbank-Unterst&uml,tzung</b>. Dies beinhaltet ein Porn-, Ad- und Tracking-Sperre für Webseiten.
     </li>
     <li>
-    <h4>The <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz</a></h4> inludes White- and Blacklist (Advertisement and Maleware). <b> Until Pi-Hole 4 and smaller</b></li>
+    <h4><a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz</a></h4> enth&auml;lt eine White- und Blacklist (Werbug und Malware). <b> f&uuml; Pi-Hole 4 und fr&uuml;her.</b></li>
     <li>
     <h4>The <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_2018-12-20_.tar.gz</a></h4> inludes White- and Blacklist (Advertisement, Maleware, Tracking and Porn).<b> Until Pi-Hole 4 and smaller</b></li>
     <li>
