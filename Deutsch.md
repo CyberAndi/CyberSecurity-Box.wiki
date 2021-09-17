@@ -73,7 +73,7 @@ curl -sSL https://install.pi-hole.net | bash</code></pre>
     <li>
     <h4>Unter <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_2018-12-20_.tar.gz</a></h4> sind White- und Blacklist (Werbung, Malware, Tracking und Porn).<b> F&uuml;r Pi-Hole 4 und fr&uuml;her</b></li>
     <li>
-    <h4>F&uuml;r Pi-Hole 4 mit <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/regex.list" target="_blank">regex.list</a></h4> enth&auml;lt Blacklist (Werbung, Malware, Tracking und Porn) mit &uuml;ber 40% Sperrrate.<br> In der Datei pi-hole-teleporter_2020-06-07_09-38-48.tar.gz ist dise REGEX-Liste f&uuml;r Pi-Hole5.
+    <h4>F&uuml;r Pi-Hole 4 mit <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/regex.list" target="_blank">regex.list</a></h4> enth&auml;lt Blacklist (Werbung, Malware, Tracking und Porn) mit &uuml;ber 40% Sperrrate.<br> In der Datei <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_2020-06-07_09-38-48.tar.gz" target="_blank">pi-hole-teleporter_2020-06-07_09-38-48.tar.gz</a> ist eine REGEX-Liste f&uuml;r Pi-Hole5.
   <pre><code>service pihole-FTL stop
 service unbound stop
 service privoxy stop
@@ -108,8 +108,8 @@ service pihole-FTL start</code></pre>
    </li>
   </ul>
   
-  <li><h3>(optional) Konfiguration auf einer AVM FRITZ!Box mit passendem Einstellungem f&uuml;r IT-Sicherheit und Port-Listen - Option f&uuml;r Alternative 2 Pi_Hole</h3>
-<h4><a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/master/CyberSecurityBox.zip" target="_blank">zip-File</a></h4> beinhaltet ein AVM FRITZ!Box-Export f&uuml;r FRITZ OS 6.80 und neuer. Dieser beinhaltet Firewall-Regeln f&uuml;r Amazon Alexa/Echo, Google Assistent, NAS, MS-Servers etc.<br>
+  <li><h3>(optional) Konfiguration auf einer AVM FRITZ!Box mit passendem Einstellungen f&uuml;r IT-Sicherheit und Port-Listen - Option f&uuml;r Alternative 2 Pi_Hole</h3>
+<h4>Das<a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/master/CyberSecurityBox.zip" target="_blank">Zip-File</a></h4> beinhaltet ein AVM FRITZ!Box-Export f&uuml;r FRITZ OS 6.80 und neuer. Dieser beinhaltet Firewall-Regeln f&uuml;r Amazon Alexa/Echo, Google Assistent, NAS, MS-Servers etc.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/Schema.PNG" width="450px"></img>
   </li></ol>
 </ul></p>
@@ -117,7 +117,7 @@ service pihole-FTL start</code></pre>
 F&uuml;r mehr Informationen besuche <a href="https://www.cyberandi.de/Smarthome">https://www.cyberandi.de/Smarthome</a>
 </p>
 <hr>
-<center>Contact: <a href="mailto:cyberandi@outlook.de">cyberandi@outlook.de</a> - Webseite: <a href="https://www.cyberandi.de" target="_blank">https://www.cyberandi.de</a></center>
+<center>Kontakt unter: <a href="mailto:cyberandi@outlook.de">cyberandi@outlook.de</a> - Webseite: <a href="https://www.cyberandi.de" target="_blank">https://www.cyberandi.de</a></center>
 </hr>
 <p>
 <p>
@@ -148,5 +148,3 @@ F&uuml;r mehr Informationen besuche <a href="https://www.cyberandi.de/Smarthome"
 <img src="https://user-images.githubusercontent.com/46010442/133786902-e4167664-97dc-4a85-a491-0698f349a572.png" ></img>
 <p> 
 <img src="https://user-images.githubusercontent.com/46010442/133786905-74f2d27a-8813-46a1-b4f9-bd415abbe14a.png" ></img>
-
-for more Information in german visit: [https://www.cyberandi.de/SmartHome](https://www.cyberandi.de/SmartHome)
