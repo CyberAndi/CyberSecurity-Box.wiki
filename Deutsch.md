@@ -13,7 +13,7 @@
   User: <i><b>root</b></i>
   <br>
   Password: <i><b></b></i><br><br>
-  Bitte &auml;der bitte sofort das Passwort<br><br>
+  Bitte &auml;ndere bitte sofort das Passwort<br><br>
   <pre><code>passwd
 [newpassword]
 [newpassword]</code></pre>
