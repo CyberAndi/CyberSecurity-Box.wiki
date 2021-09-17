@@ -66,7 +66,7 @@ curl -sSL https://install.pi-hole.net | bash</code></pre>
     </li>
     <li>
     <h4>Die Datei <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/pi-hole-teleporter_2020-06-07_09-38-48.tar.gz" target="_blank">pi-hole-teleporter_2020-06-07_09-38-48.tar.gz</a></h4>
-      ist die neuste Version mit <b>PiHole 5.0 und Datenbank-Unterst&uml,tzung</b>. Dies beinhaltet ein Porn-, Ad- und Tracking-Sperre für Webseiten.
+      ist die neuste Version mit <b>PiHole 5.0 und Datenbank-Unterst&uuml;tzung</b>. Diese beinhaltet ein Porn-, Werbe- und Tracking-Sperre f&uuml;r Webseiten.
     </li>
     <li>
     <h4><a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz</a></h4> enth&auml;lt eine White- und Blacklist (Werbung und Malware). <b> f&uuml; Pi-Hole 4 und fr&uuml;her.</b></li>
