@@ -35,14 +35,14 @@
     <li><b>GUEST</b> nur f&uuml;r Deine G&auml;ste</li>
   </ul><br>
   Alle WLAN-Netze haben folgendes WiFi-Passwort/-Key: <i><b>Cyber,Sec9ox</b></i><br><br>
-  Alle diese separaten Subnetze haben ein eigenes <b>VLAN (Virtuelles LAN)</b>, welches jeweils einen eigenen Ethernet-Port am Router besitzen. Die VLAN-IDs liegen jeweils zwischen <b>VLAN_ID 101</> und <b>VLAN_ID 106</b>. 
+  Alle diese separaten Subnetze haben ein eigenes <b>VLAN (Virtuelles LAN)</b>, welches jeweils einen eigenen Ethernet-Port am Router besitzen. Die VLAN-IDs liegen jeweils zwischen <b>VLAN_ID 101</b> und <b>VLAN_ID 106</b>. 
   <p>
   Die passenden Screenshots befinden sich <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/README.md#screenshots">hier</a>. 
   </li>
   
   <li><h3>Installation CyberSecurityBox (RasPi) - Alternative 2</h3>
-  Als erstes braucht mman einen Raspberry Pi 3b oder 4 und eine Micro-SD-Card mit midestens 8 GByte Speicherplatz.
-  Daf&uuml;r nehmen wir das passende <b><a href="https://www.raspberrypi.org/downloads/raspbian/" target="_blank">Raspbian-SD-Card-Image</a></b> oder die DaTei <b>CyberSecurityBox_2.img</b>. diese ist ein  Pi-Hole, UnBound und torrc Image welches sofort nutzbar ist.
+  Als erstes braucht mman einen Raspberry Pi 3b oder 4 und eine Micro-SD-Card mit mindestens 8 GByte Speicherplatz.
+  Daf&uuml;r nehmen wir das passende <b><a href="https://www.raspberrypi.org/downloads/raspbian/" target="_blank">Raspbian-SD-Card-Image</a></b> oder die Datei <b>CyberSecurityBox_2.img</b>. diese ist ein Pi-Hole, UnBound und torrc Image welches sofort nutzbar ist.
   <br>Schreibe eines der beiden genannten Images mit <b><a href="https://www.balena.io/etcher/" target="_blank">balenaEtcher</a></b> auf die SD-Karte. <br>Stecke die SD-Card in den RasPi. Und benutze SSH oder Putty f&uuml;r die Installation und tippe folgenden Code ein:.<br><br>
   <pre><code>ssh [ip-address of RasPi]</code></pre>
   User: <i><b>pi</b></i>
@@ -53,7 +53,7 @@
 [newpassword]
 [newpassword]</code></pre>
   Bitte das ge&auml;nderte <i><b>newpassword</b></i> sicher notieren.<br>
-  <br>Jetz mit folgenden Text weitertippen:<br>
+  <br>Jetzt mit folgenden Text weitertippen:<br>
   <pre><code>sudo su
 apt-get update
 apt-get upgrade -y</code></pre>
@@ -69,7 +69,7 @@ curl -sSL https://install.pi-hole.net | bash</code></pre>
       ist die neuste Version mit <b>PiHole 5.0 und Datenbank-Unterst&uml,tzung</b>. Dies beinhaltet ein Porn-, Ad- und Tracking-Sperre für Webseiten.
     </li>
     <li>
-    <h4><a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz</a></h4> enth&auml;lt eine White- und Blacklist (Werbug und Malware). <b> f&uuml; Pi-Hole 4 und fr&uuml;her.</b></li>
+    <h4><a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz</a></h4> enth&auml;lt eine White- und Blacklist (Werbung und Malware). <b> f&uuml; Pi-Hole 4 und fr&uuml;her.</b></li>
     <li>
     <h4>Unter <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_2018-12-20_.tar.gz</a></h4> sind White- und Blacklist (Werbung, Malware, Tracking und Porn).<b> F&uuml;r Pi-Hole 4 und fr&uuml;her</b></li>
     <li>
