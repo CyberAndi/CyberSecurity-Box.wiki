@@ -9,7 +9,7 @@
 <ul><ol><li><h3>Installation auf einem OpenWRT-Router(Fritz!Box, TP-Link etc.)  - Alternative 1</h3>
   Gehe zur <a href="https://openwrt.org/" target="_blank"> OpenWRT-Projekt-Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> Deines Routermodels runter.<br>
   Nach dem Flashen der Firmware benutze SSH oder <a href="https://www.putty.org/">Putty</a> f&uuml;r die Installation und tippe die folgenden Zeilen ein.<br><br>
-  <pre><code>ssh [ip-address of OpenWRT]</code></pre>
+  <pre><code>ssh [ip-address vom OpenWRT]</code></pre>
   User: <i><b>root</b></i>
   <br>
   Password: <i><b></b></i><br><br>
@@ -44,7 +44,7 @@
   Als erstes braucht man einen Raspberry Pi 3b oder 4 und eine Micro-SD-Card mit mindestens 8 GByte Speicherplatz.
   Daf&uuml;r nehmen wir das passende <b><a href="https://www.raspberrypi.org/downloads/raspbian/" target="_blank">Raspbian-SD-Card-Image</a></b> oder die Datei <b>CyberSecurityBox_2.img</b>. diese ist ein Pi-Hole, UnBound und torrc Image welches sofort nutzbar ist.
   <br>Schreibe eines der beiden genannten Images mit <b><a href="https://www.balena.io/etcher/" target="_blank">balenaEtcher</a></b> auf die SD-Karte. <br>Stecke die SD-Card in den RasPi. Und benutze SSH oder <a href="https://www.putty.org/">Putty</a> f&uuml;r die Installation und tippe folgenden Code ein:.<br><br>
-  <pre><code>ssh [ip-address of RasPi]</code></pre>
+  <pre><code>ssh [ip-address vom RasPi]</code></pre>
   User: <i><b>pi</b></i>
   <br>
   Password: <i><b>raspberry</b></i><br><br>
