@@ -19,7 +19,9 @@
 [newpassword]</code></pre>
   Bitte notiere es Dir an einer sicheren Stelle. <i><b>newpassword</b></i>.<br>
   <br>
-  Kopiere jetzt den Code von <b><a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor_unbound_openwrt.txt" target="_blank">https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor_unbound_openwrt.txt</a></b> und f&uuml;ge ihn in ssh/putty ein. <br> <br> Jetzt erscheinen einige Fragen zu Deinem Netzwerk und Deinen Ger&auml;ten.  <b>Achtung: Alle Parameter werden ben&ouml;tigt !!</b>.
+  Lade das Installscript mit:<br><br>
+  <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/openWRT_install.sh && sh openWRT_install.sh</code></pre>
+  herunter und es startet gleich automatisch. <br> <br> Jetzt erscheinen einige Fragen zu Deinem Netzwerk und Deinen Ger&auml;ten.  <b>Achtung: Alle Parameter werden ben&ouml;tigt !!</b>.
   <p>
  <img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=489px></img>
   <p>
