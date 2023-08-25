@@ -114,7 +114,7 @@ service pihole-FTL start</code></pre>
   </li></ol>
 </ul></p>
 <p>
-For more Information in german visit https://cyberandi.tumblr.com/Smarthome
+For more Information in german visit <a href="https://cyberandi.tumblr.com/Smarthome" target="_blank">https://cyberandi.tumblr.com/Smarthome</a>
 </p>
 <hr>
 <center>Contact: <a href="mailto:cyberandi@outlook.de">cyberandi@outlook.de</a> - Website: <a href="https://cyberandi.tumblr.com" target="_blank">https://cyberandi.tumblr.com</a></center>
