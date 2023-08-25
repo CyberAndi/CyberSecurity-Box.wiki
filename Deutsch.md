@@ -118,10 +118,10 @@ service pihole-FTL start</code></pre>
   </li></ol>
 </ul></p>
 <p>
-F&uuml;r mehr Informationen besuche <a href="https://www.cyberandi.de/Smarthome">https://www.cyberandi.de/Smarthome</a>
+F&uuml;r mehr Informationen besuche <a href="https://cyberandi.tumblr.com/Smarthome">https://cyberandi.tumblr.com/Smarthome</a>
 </p>
 <hr>
-<center>Kontakt unter: <a href="mailto:cyberandi@outlook.de">cyberandi@outlook.de</a> - Webseite: <a href="https://www.cyberandi.de" target="_blank">https://www.cyberandi.de</a></center>
+<center>Kontakt unter: <a href="mailto:cyberandi@outlook.de">cyberandi@outlook.de</a> - Webseite: <a href="https://cyberandi.tumblr.com" target="_blank">https://cyberandi.tumblr.com</a></center>
 </hr>
 <p>
 <p>
