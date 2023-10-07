@@ -4,7 +4,7 @@
 <p>
   Lade zuerst den <b><a href="https://brave.com/download/" target="_blank"><img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/brave-logo-sans-text.svg" height="16px"></img> Brave-Browser</a></b> von der <a href="https://brave.com/" target="_blank">Brave-Website</a> 
 <p>
-<ul><ol><li><h3>Installation auf einem OpenWRT-Router(Fritz!Box, TP-Link etc.)  - Alternative 1</h3>
+<ul><ol><li><h3>Installation auf einem <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="24px" style="max-width: 100%; vertical-align: middle"></img>-Router(<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/avm_logo.svg" height="24px" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7)"></img> Fritz!Box, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tplink-logo-white.svg" height="24px" style="max-width: 100%; vertical-align: middle"></img> etc.)  - Alternative 1</h3>
   Gehe zur <a href="https://openwrt.org/" target="_blank"> <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="16px"></img> -Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> Deines Routermodels runter.<br>
   Nach dem Flashen der Firmware benutze SSH oder <a href="https://www.putty.org/">Putty</a> f&uuml;r die Installation und tippe die folgenden Zeilen ein.<br><br>
   <pre><code>ssh [ip-address vom OpenWRT]</code></pre>
