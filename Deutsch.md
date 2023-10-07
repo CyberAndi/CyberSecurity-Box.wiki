@@ -4,10 +4,10 @@
 <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/Version2/CyberSecurityBox.jpg" alt="Logo" width="300px"> </img>
 
 <p>
-  Lade zuerst den <b><a href="https://brave.com/download/" target="_blank">Brave-Browser</a></b> von der <a href="https://brave.com/" target="_blank">Brave-Website</a> 
+  Lade zuerst den <b><a href="https://brave.com/download/" target="_blank"><img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/brave-logo-sans-text.svg" height="16px"></img> Brave-Browser</a></b> von der <a href="https://brave.com/" target="_blank">Brave-Website</a> 
 <p>
 <ul><ol><li><h3>Installation auf einem OpenWRT-Router(Fritz!Box, TP-Link etc.)  - Alternative 1</h3>
-  Gehe zur <a href="https://openwrt.org/" target="_blank"> OpenWRT-Projekt-Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> Deines Routermodels runter.<br>
+  Gehe zur <a href="https://openwrt.org/" target="_blank"> <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="16px"></img> -Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> Deines Routermodels runter.<br>
   Nach dem Flashen der Firmware benutze SSH oder <a href="https://www.putty.org/">Putty</a> f&uuml;r die Installation und tippe die folgenden Zeilen ein.<br><br>
   <pre><code>ssh [ip-address vom OpenWRT]</code></pre>
   User: <i><b>root</b></i>
