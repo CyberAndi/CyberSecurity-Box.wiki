@@ -1,6 +1,4 @@
-# CyberSecurity-Box WiKi
-<h3>Willkommen beim CyberSecurity-Box Wiki!</h3>
-
+# CyberSecurity-Box
 <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/Version2/CyberSecurityBox.jpg" alt="Logo" width="300px"> </img>
 
 <p>
