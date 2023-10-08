@@ -48,7 +48,7 @@
   Die passenden Screenshots befinden sich <a href="https://github.com/CyberAndi/CyberSecurity-Box/wiki/Deutsch#screenshots">hier</a>. 
   </li>
   
-  <li><h3>Alternative 2 - Installation CyberSecurity-Box (RasPi)</h3>
+  <li><h3>Alternative 2 - Installation CyberSecurity-Box (Raspberry-Pi)</h3>
   Als erstes braucht man einen Raspberry Pi 3b oder 4 und eine Micro-SD-Card mit mindestens 8 GByte Speicherplatz.
   Daf&uuml;r nehmen wir das passende <b><a href="https://www.raspberrypi.org/downloads/raspbian/" target="_blank">Raspbian-SD-Card-Image</a></b> oder die Datei <b>CyberSecurityBox_2.img</b>. diese ist ein Pi-Hole, UnBound und torrc Image welches sofort nutzbar ist.
   <br>Schreibe eines der beiden genannten Images mit <b><a href="https://www.balena.io/etcher/" target="_blank">balenaEtcher</a></b> auf die SD-Karte. <br>Stecke die SD-Card in den RasPi. Und benutze SSH oder <a href="https://www.putty.org/">Putty</a> f&uuml;r die Installation und tippe folgenden Code ein:.<br><br>
