@@ -5,7 +5,7 @@
 <p>
   Lade zuerst den <b><a href="https://brave.com/download/" target="_blank"><img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/brave-logo-sans-text.svg" height="16px"></img> Brave-Browser</a></b> von der <a href="https://brave.com/" target="_blank">Brave-Website</a> 
 <p>
-<ul><ol><li><h3>Installation auf einem <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="24px" style="max-width: 100%; vertical-align: middle"></img>-Router(<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/avm_logo.svg" height="24px" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7)"></img> Fritz!Box, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tplink-logo-white.svg" height="24px" style="max-width: 100%; vertical-align: middle"></img> etc.)  - Alternative 1</h3>
+<ul><ol><li><h3>Alternative 1 - Installation auf einem <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="24px" style="max-width: 100%; vertical-align: middle"></img>-Router(<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/avm_logo.svg" height="24px" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7)"></img> Fritz!Box, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tplink-logo-white.svg" height="24px" style="max-width: 100%; vertical-align: middle"></img> etc.)</h3>
   Gehe zur <a href="https://openwrt.org/" target="_blank"> <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="16px"></img> -Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> Deines Routermodels runter.<br>
   Nach dem Flashen der Firmware benutze SSH oder <a href="https://www.putty.org/">Putty</a> f&uuml;r die Installation und tippe die folgenden Zeilen ein.<br><br>
   <pre><code>ssh [ip-address vom OpenWRT]</code></pre>
@@ -49,7 +49,7 @@
   Die passenden Screenshots befinden sich <a href="https://github.com/CyberAndi/CyberSecurity-Box/wiki/Deutsch#screenshots">hier</a>. 
   </li>
   
-  <li><h3>Installation CyberSecurityBox (RasPi) - Alternative 2</h3>
+  <li><h3>Alternative 2 - Installation CyberSecurity-Box (RasPi)</h3>
   Als erstes braucht man einen Raspberry Pi 3b oder 4 und eine Micro-SD-Card mit mindestens 8 GByte Speicherplatz.
   Daf&uuml;r nehmen wir das passende <b><a href="https://www.raspberrypi.org/downloads/raspbian/" target="_blank">Raspbian-SD-Card-Image</a></b> oder die Datei <b>CyberSecurityBox_2.img</b>. diese ist ein Pi-Hole, UnBound und torrc Image welches sofort nutzbar ist.
   <br>Schreibe eines der beiden genannten Images mit <b><a href="https://www.balena.io/etcher/" target="_blank">balenaEtcher</a></b> auf die SD-Karte. <br>Stecke die SD-Card in den RasPi. Und benutze SSH oder <a href="https://www.putty.org/">Putty</a> f&uuml;r die Installation und tippe folgenden Code ein:.<br><br>
