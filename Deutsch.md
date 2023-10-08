@@ -84,8 +84,9 @@ target="_blank">pi-hole-teleporter_2020-06-07_09-38-48.tar.gz</a></h4>
     <h4>Unter <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/pi-hole-teleporter_CyberSecurity_Box_without_Porn.tar.gz" target="_blank">pi-hole-teleporter_CyberSecurity_Box_2018-12-20_.tar.gz</a></h4> sind White- und Blacklist (Werbung, Malware, Tracking und Porn).<b> F&uuml;r Pi-Hole 4 und fr&uuml;her</b></li>
     <li>
     <h4>F&uuml;r Pi-Hole 4 mit <a href="https://github.com/CyberAndi/CyberSecurity-Box/raw/master/regex.list" target="_blank">regex.list</a></h4> enth&auml;lt Blacklist (Werbung, Malware, Tracking und Porn) mit &uuml;ber 40% Sperrrate.</li> 
-<li>In der Datei <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/pi-hole-teleporter_2020-06-07_09-38-48.tar.gz" target="_blank">pi-hole-teleporter_2020-06-07_09-38-48.tar.gz</a> ist eine REGEX-Liste f&uuml;r Pi-Hole5.</li><p>
-  <pre><code>service pihole-FTL stop
+<li>In der Datei <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/pi-hole-teleporter_2020-06-07_09-38-48.tar.gz" target="_blank">pi-hole-teleporter_2020-06-07_09-38-48.tar.gz</a> ist eine REGEX-Liste f&uuml;r Pi-Hole5.
+   <p>
+    <pre><code>service pihole-FTL stop
 service unbound stop
 service privoxy stop
 service tor stop
@@ -115,11 +116,12 @@ cp blockingpage.css /var/www/html/pihole/
 service tor start
 service privoxy start
 service unbound start
-service pihole-FTL start</code></pre>
+service pihole-FTL start
+    </code></pre>
    </li>
   </ul>
   
-  <li><h3>(optional) Konfiguration auf einer AVM FRITZ!Box mit passendem Einstellungen f&uuml;r IT-Sicherheit und Port-Listen - Option f&uuml;r Alternative 2 Pi_Hole</h3>
+  <li><h3>Option for Alternative 2 Pi_Hole- Konfiguration auf einer AVM FRITZ!Box mit passendem Einstellungen f&uuml;r IT-Sicherheit und Port-Listen</h3>
 <h4>Das <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/master/CyberSecurityBox.zip" target="_blank">Zip-File</a></h4> beinhaltet ein AVM FRITZ!Box-Export f&uuml;r FRITZ OS 6.80 und neuer. Dieser beinhaltet Firewall-Regeln f&uuml;r Amazon Alexa/Echo, Google Assistent, NAS, MS-Servers etc.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/Schema.PNG" width="450px"></img>
   </li></ol>
