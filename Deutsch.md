@@ -1,11 +1,11 @@
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/Version2/CyberSecurityBox.jpg" alt="Logo" width="300px"> </img>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/Version2/CyberSecurityBox.jpg" alt="Logo" width="300px">
 # CyberSecurity-Box 
 <h4>(inkl. Ad Blocker, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/Unbound_FC_Shaded_cropped.svg" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7); padding: 0.25em; height:1em" height="16px"> (DNS), <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor-logo%402x.png" style="max-width: 100%;  padding: 0em; height:1em"  height="16px"> oder optional mit <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/pihole.png" style="max-width: 100%;  padding: 0em; height:1em"  height="16px"> Pi-Hole(incl. DB) und ntopng) </h4>
 <p>
-  Lade zuerst den <b><a href="https://brave.com/download/" target="_blank"><img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/brave-logo-sans-text.svg" height="16px"></img> Brave-Browser</a></b> von der <a href="https://brave.com/" target="_blank">Brave-Website</a> 
+  Lade zuerst den <b><a href="https://brave.com/download/" target="_blank"><img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/brave-logo-sans-text.svg" height="16px"> Brave-Browser</a></b> von der <a href="https://brave.com/" target="_blank">Brave-Website</a> 
 <p>
-<ul><ol><li><h3>Alternative 1 - Installation auf einem <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="24px" style="max-width: 100%; vertical-align: middle"></img>-Router(<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/avm_logo.svg" height="24px" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7)"></img> Fritz!Box, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tplink-logo-white.svg" height="24px" style="max-width: 100%; vertical-align: middle"></img> etc.)</h3>
-  Gehe zur <a href="https://openwrt.org/" target="_blank"> <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="16px"></img> -Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> Deines Routermodels runter.<br>
+<ul><ol><li><h3>Alternative 1 - Installation auf einem <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="24px" style="max-width: 100%; vertical-align: middle">-Router(<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/avm_logo.svg" height="24px" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7)"> Fritz!Box, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tplink-logo-white.svg" height="24px" style="max-width: 100%; vertical-align: middle"> etc.)</h3>
+  Gehe zur <a href="https://openwrt.org/" target="_blank"> <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="16px"> -Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> Deines Routermodels runter.<br>
   Nach dem Flashen der Firmware benutze SSH oder <a href="https://www.putty.org/">Putty</a> f&uuml;r die Installation und tippe die folgenden Zeilen ein.<br><br>
   <pre><code>ssh [ip-address vom OpenWRT]</code></pre>
   User: <i><b>root</b></i>
@@ -29,7 +29,7 @@
   <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/openWRT19_install.sh && sh openWRT19_install.sh</code></pre>
   herunter und es startet gleich automatisch. <br> <br> Jetzt erscheinen einige Fragen zu Deinem Netzwerk und Deinen Ger&auml;ten.  <b>Achtung: Alle Parameter werden ben&ouml;tigt !!</b>.
   <p>
- <img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=489px></img>
+ <img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=489px>
   <p>
    Nach dem Reboot hast Du folgende Netzwerke angelegt:<br><br>
     <ul>
@@ -122,7 +122,7 @@ service pihole-FTL start
   
   <li><h3>Option for Alternative 2 Pi_Hole- Konfiguration auf einer AVM FRITZ!Box mit passendem Einstellungen f&uuml;r IT-Sicherheit und Port-Listen</h3>
 <h4>Das <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/master/CyberSecurityBox.zip" target="_blank">Zip-File</a></h4> beinhaltet ein AVM FRITZ!Box-Export f&uuml;r FRITZ OS 6.80 und neuer. Dieser beinhaltet Firewall-Regeln f&uuml;r Amazon Alexa/Echo, Google Assistent, NAS, MS-Servers etc.<br><br>
-  <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/Schema.PNG" width="450px"></img>
+  <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/Schema.PNG" width="450px">
   </li></ol>
 </ul></p>
 <p>
@@ -135,36 +135,36 @@ F&uuml;r mehr Informationen besuche <a href="https://cyberandi.tumblr.com/Smarth
 <p>
 <h3>Screenshots</h3>
 <p>
-<img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=50%></img>
+<img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=50%>
 <p>
-  <img src="https://user-images.githubusercontent.com/46010442/133788783-9ef6d6c9-4428-4bb1-9971-ddb40f524e4b.png"  width=50%></img>
+  <img src="https://user-images.githubusercontent.com/46010442/133788783-9ef6d6c9-4428-4bb1-9971-ddb40f524e4b.png"  width=50%>
  <p>
- <img src="https://user-images.githubusercontent.com/46010442/133788864-be55d84f-47d3-44b9-9134-31b903ff1938.png"  width=50%></img>
+ <img src="https://user-images.githubusercontent.com/46010442/133788864-be55d84f-47d3-44b9-9134-31b903ff1938.png"  width=50%>
  <p>
- <img src="https://user-images.githubusercontent.com/46010442/133788889-e6e42258-6f8d-4d8b-a3f3-2d557e490531.png"  width=50%></img>
+ <img src="https://user-images.githubusercontent.com/46010442/133788889-e6e42258-6f8d-4d8b-a3f3-2d557e490531.png"  width=50%>
 <p>
- <img src="https://user-images.githubusercontent.com/46010442/133786871-56b38494-6326-4194-8e37-1f62a4b30d9d.png"  width=50%></img>
+ <img src="https://user-images.githubusercontent.com/46010442/133786871-56b38494-6326-4194-8e37-1f62a4b30d9d.png"  width=50%>
 <p>
- <img src="https://user-images.githubusercontent.com/46010442/133786876-76f2cf7d-5fe4-4a64-81a5-66d1333a52ec.png"  width=50%></img>
+ <img src="https://user-images.githubusercontent.com/46010442/133786876-76f2cf7d-5fe4-4a64-81a5-66d1333a52ec.png"  width=50%>
  <p>
- <img src="https://user-images.githubusercontent.com/46010442/133786879-ebaed5be-1853-48c2-b3fa-dc22966e454f.png"  width=50%></img>
+ <img src="https://user-images.githubusercontent.com/46010442/133786879-ebaed5be-1853-48c2-b3fa-dc22966e454f.png"  width=50%>
  <p>
- <img src="https://user-images.githubusercontent.com/46010442/133790948-5b2b2d82-c296-4484-831b-9527ed791ba9.png"  width=50%> </img>
-  <p>
- <img src="https://user-images.githubusercontent.com/46010442/133790213-459364b2-5120-491f-8db4-7b009f8ed46b.png"  width=50%></img>
+ <img src="https://user-images.githubusercontent.com/46010442/133790948-5b2b2d82-c296-4484-831b-9527ed791ba9.png"  width=50%> 
+ <p>
+ <img src="https://user-images.githubusercontent.com/46010442/133790213-459364b2-5120-491f-8db4-7b009f8ed46b.png"  width=50%>
  <p> 
-<img src="https://user-images.githubusercontent.com/46010442/133786886-1caf75ce-e220-40d3-adcb-980bf081a8a9.png"  width=50%></img>
+<img src="https://user-images.githubusercontent.com/46010442/133786886-1caf75ce-e220-40d3-adcb-980bf081a8a9.png"  width=50%>
 <p>
-<img src="https://user-images.githubusercontent.com/46010442/133786890-071828fc-80dd-4ce6-ab08-15ce47c9f000.png"  width=50%></img>
+<img src="https://user-images.githubusercontent.com/46010442/133786890-071828fc-80dd-4ce6-ab08-15ce47c9f000.png"  width=50%>
 <p>
-<img src="https://user-images.githubusercontent.com/46010442/133786902-e4167664-97dc-4a85-a491-0698f349a572.png"  width=50%></img>
+<img src="https://user-images.githubusercontent.com/46010442/133786902-e4167664-97dc-4a85-a491-0698f349a572.png"  width=50%>
 <p> 
-<img src="https://user-images.githubusercontent.com/46010442/133786905-74f2d27a-8813-46a1-b4f9-bd415abbe14a.png"  width=50%></img>
+<img src="https://user-images.githubusercontent.com/46010442/133786905-74f2d27a-8813-46a1-b4f9-bd415abbe14a.png"  width=50%>
 <p>
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/d3fcdc8a-b8f0-4531-bca4-b7e9831a020b.png" width=50%></img>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/d3fcdc8a-b8f0-4531-bca4-b7e9831a020b.png" width=50%>
 <p>
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/282b4391-3a9e-4efe-8b8a-73efd6b22dc0.png" width=50%></img>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/282b4391-3a9e-4efe-8b8a-73efd6b22dc0.png" width=50%>
 <p>
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/5b502b53-1cea-4024-afc5-3847ac6cccca.png" width=50%></img>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/5b502b53-1cea-4024-afc5-3847ac6cccca.png" width=50%>
 <p>
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/3906e52e-3e02-47ae-9b61-ecb9e498955b.png" width=50%></img>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/3906e52e-3e02-47ae-9b61-ecb9e498955b.png" width=50%>
