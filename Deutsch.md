@@ -12,8 +12,9 @@
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//Firmware_Config.png" alt="select_packages" width="50%"> </img><br><br>
 Und in das Feld <code>Script to run on first boot (uci-defaults)</code> den folgenden Code<br><br>
   <pre><code>cat << EOF > /etc/rc.local
-	  wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/openWRT23_install.sh -P /root/ && sh openWRT23_install.sh
-  EOF</code></pre> einfügen.<br><br>
+	  wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/openWRT23_install.sh -P /root/ && sh /root/openWRT23_install.sh
+EOF
+</code></pre> einfügen.<br><br>
     Dann generiere mit <code>Request Build</code> die Firmware.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//Request_build.png" alt="select_packages" width="50%"> </img>.<br><br>
   Danach lade mit <code>Kernel</code> die Datei runter.<br><br>
