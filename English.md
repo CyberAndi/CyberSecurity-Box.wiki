@@ -76,7 +76,7 @@ Else skip this Part and go to <a href="#afterreboot">Network-Overview </a>.<br><
   </code>
   </details>
 </li>
-   <li><h3 id="afterreboot">After the reboot you will have following Networks:<br><br>
+   <li><h3 id="afterreboot">After the reboot you will have following Networks:</h3><br><br>
     <ul>
     <li><b>REPEATER</b> for internal Communication between Router and Repeater for all of this Networks</li>
       <li><b>VOICE</b> for Amazon Alexa, Google Assistent or other Voice Assistent-Systems</li>
