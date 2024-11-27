@@ -55,7 +55,8 @@ exit 0
 [newpassword]</code></pre>
   Don´t forget to note the <i><b>newpassword</b></i>.<br><br>
   Don´t forget to note the <i><b>newpassword</b></i>. Now go to the <a href="#afterreboot">Network-Overview </a>.
-<br><br><details>
+<br><br>
+<details>
   <summary>If you didn´t insert the <code>Script to run on first boot (uci-defaults)</code> then download the Installscript.  (For more Informations open here). </summary> It starts automatically.
 Else skip this Part and go to <a href="#afterreboot">Network-Overview </a>.<br><br>
   for OpenWRT Version 23.x.xx<br><br>
