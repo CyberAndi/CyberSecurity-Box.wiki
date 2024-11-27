@@ -11,8 +11,7 @@ Please click before on <code>Customize installed packages and/or first boot scri
   into the field <code>Installed Packages</code>.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//Firmware_Config.png" alt="select_packages" width="50%"> </img><br><br>
 And in the field <code>Script to run on first boot (uci-defaults)</code> insert.<br><br>
-   <pre><code>
-	cat << EOF > /etc/rc.local
+   <pre><code>cat << EOF > /etc/rc.local
         uci set network.wan6.disabled='1'
 	uci set uhttpd.main.index_page='index.php'
 	uci set uhttpd.main.interpreter='.php=/usr/bin/php-cgi'
