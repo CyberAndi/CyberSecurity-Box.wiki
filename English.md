@@ -75,7 +75,8 @@ Else skip this Part and go to <a href="#afterreboot">Network-Overview </a>.<br><
   <img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width="50%"></img>
   </code>
   </details>
-   After the reboot you will have following Networks:<br><br>
+</li>
+   <li><h3 id="afterreboot">After the reboot you will have following Networks:<br><br>
     <ul>
     <li><b>REPEATER</b> for internal Communication between Router and Repeater for all of this Networks</li>
       <li><b>VOICE</b> for Amazon Alexa, Google Assistent or other Voice Assistent-Systems</li>
