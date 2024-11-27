@@ -11,8 +11,7 @@
   in das Feld <code>Installed Packages</code> ein.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//Firmware_Config.png" alt="select_packages" width="50%"> </img><br><br>
 Und in das Feld <code>Script to run on first boot (uci-defaults)</code> den folgenden Code<br><br>
-   <pre><code>
-	cat << EOF > /etc/rc.local
+   <pre><code>cat << EOF > /etc/rc.local
         uci set network.wan6.disabled='1'
 	uci set uhttpd.main.index_page='index.php'
 	uci set uhttpd.main.interpreter='.php=/usr/bin/php-cgi'
