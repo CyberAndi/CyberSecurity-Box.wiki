@@ -11,23 +11,33 @@ Please click before on <code>Customize installed packages and/or first boot scri
   into the field <code>Installed Packages</code>.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//Firmware_Config.png" alt="select_packages" width="50%"> </img><br><br>
 And in the field <code>Script to run on first boot (uci-defaults)</code> insert.<br><br>
-  <pre><code>cat << EOF > /etc/rc.local
+   <pre><code>
+	cat << EOF > /etc/rc.local
+        uci set network.wan6.disabled='1'
+	uci set uhttpd.main.index_page='index.php'
+	uci set uhttpd.main.interpreter='.php=/usr/bin/php-cgi'
+	uci commit && reload_config
+       	service network restart
 	if [ ! -f /root/openWRT23_install.sh ]
 		then
-			wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/openWRT23_install.sh -P /root/ && sh /root/openWRT23_install.sh
+        		rm /www/index.html
+	  		wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/openWRT23_install.sh -P /root/ > /root/log2
+	  		wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/index.php -P /www/ > /root/log3
 		else
 			rm /root/*.sh
 	fi
 	if [ ! -f /root/run ] 
 		then
-			echo $(date) > /root/run
-			exit 0
+                	echo $(date) > /root/run
+                	exit 0
 	fi
-	cat << EOF > /etc/rc.local
-	EOF
+	rm /etc/rc.local
+	echo "<?php phpinfo(); ?>" > /www/phpinfo.php
+	echo "exit 0" > /etc/rc.local
 EOF
-exit 0   
+exit 0
 </code></pre>
+
     then press <code>Request Build</code><br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//Request_build.png" alt="select_packages" width="50%"> </img>.<br><br>
   Afterwards generate the File with <code>Kernel</code> and download it.<br><br>
