@@ -54,9 +54,9 @@ exit 0
 [newpassword]
 [newpassword]</code></pre>
   Bitte notiere es Dir an einer sicheren Stelle. <i><b>newpassword</b></i>.<br><br>
-Jetzt springe zu <a href="#afterreboot">Netzwerkübersicht</a>.
+Jetzt springe zur <a href="#afterreboot">Netzwer&uuml;bersicht</a>.
 <br><br><details>
-<summary>Wurde der Code nicht bei <code>Script to run on first boot (uci-defaults)</code> eingef&uuml;gt, dann downloade das unten genannte Installationsscript. (F&uuml;r mehr Informationen &ouml;ffne hier). Es startet danach automatisch.</summary><br>Sonst &uuml;bersspringe diesen Bereich und gehe zu <a href="#afterreboot">Netzwerk&uuml;berblick</a>.<br><br>
+<summary>Wurde der Code nicht bei <code>Script to run on first boot (uci-defaults)</code> eingef&uuml;gt, dann downloade das unten genannte Installationsscript. (F&uuml;r mehr Informationen &ouml;ffne hier). Es startet danach automatisch.</summary><br>Sonst &uuml;bersspringe diesen Bereich und gehe zur <a href="#afterreboot">Netzwerk&uuml;bersicht</a>.<br><br>
   <br>
   Lade das Installscript mit:<br><br>
  f&uuml;r OpenWRT Version 23.x.xx<br><br>
