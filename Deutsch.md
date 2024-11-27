@@ -53,7 +53,10 @@ exit 0
   <pre><code>passwd
 [newpassword]
 [newpassword]</code></pre>
-  Bitte notiere es Dir an einer sicheren Stelle. <i><b>newpassword</b></i>.<br>
+  Bitte notiere es Dir an einer sicheren Stelle. <i><b>newpassword</b></i>.<br><br>
+Jetzt springe zu <a href="#afterreboot">Netzwerkübersicht</a>.
+<br><br><details>
+<summary>Wurde der Code nicht bei <code>Script to run on first boot (uci-defaults)</code> eingef&uuml;gt, dann downloade das unten genannte Installationsscript. (F&uuml;r mehr Informationen &ouml;ffne hier). Es startet danach automatisch.</summary><br>Sonst &uuml;bersspringe diesen Bereich und gehe zu <a href="#afterreboot">Netzwerk&uuml;berblick</a>.<br><br>
   <br>
   Lade das Installscript mit:<br><br>
  f&uuml;r OpenWRT Version 23.x.xx<br><br>
@@ -69,9 +72,9 @@ exit 0
   <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/openWRT19_install.sh && sh openWRT19_install.sh</code></pre>
   herunter und es startet gleich automatisch. <br> <br> Jetzt erscheinen einige Fragen zu Deinem Netzwerk und Deinen Ger&auml;ten.  <b>Achtung: Alle Parameter werden ben&ouml;tigt !!</b>.
   <p>
- <img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=489px>
-  <p>
-   Nach dem Reboot hast Du folgende Netzwerke angelegt:<br><br>
+ <img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=489px></details>
+  <p></li>
+   <li><h3 id="afterreboot">Nach dem Reboot hast Du folgende Netzwerke angelegt:</h3><br><br>
     <ul>
     <li><b>REPEATER</b> f&uuml;r interne Kommunikation zwischen Router und Repeater auf allen oben angelegten Netzwerken.</li>
       <li><b>VOICE</b> f&uuml;r Amazon Alexa, Google Assistent oder andere Spachassistenten</li>
