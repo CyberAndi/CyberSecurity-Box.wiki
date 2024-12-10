@@ -44,10 +44,9 @@ service network restart
 		echo "exit 0" > /etc/rc.local
 	EOF
 exit 0
-
 </code></pre>
 
-    then press <code>Request Build</code><br><br>
+    then press <code>Request Build</code>.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//Request_build.png" alt="select_packages" width="50%"> </img>.<br><br>
   Afterwards generate the File with <code>Kernel</code> and download it.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//generate_firmware.png" alt="select_packages" width="50%"> </img>
