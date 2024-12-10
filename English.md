@@ -11,11 +11,9 @@ Please click before on <code>Customize installed packages and/or first boot scri
   into the field <code>Installed Packages</code>.<br><br>
 <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/Make Firmware.gif" alt="Make Firmware" width="50%"> </img>
 <br><br>
-
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//Firmware_Config.png" alt="select_packages" width="50%"> </img><br><br>
-And in the field <code>Script to run on first boot (uci-defaults)</code> insert.<br><br>
-   <pre><code>
-uci set network.wan6.disabled='1'
+And in the field <code>Script to run on first boot (uci-defaults)</code>:<br><br>
+   <pre><code>uci set network.wan6.disabled='1'
 uci delete wireless.radio0.disabled
 uci delete wireless.radio1.disabled
 uci set uhttpd.main.index_page='index.php'
@@ -45,8 +43,8 @@ service network restart
 	EOF
 exit 0
 </code></pre>
-
-    then press <code>Request Build</code>.<br><br>
+<br><br>
+    Then press <code>Request Build</code>.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//Request_build.png" alt="select_packages" width="50%"> </img>.<br><br>
   Afterwards generate the File with <code>Kernel</code> and download it.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//generate_firmware.png" alt="select_packages" width="50%"> </img>
