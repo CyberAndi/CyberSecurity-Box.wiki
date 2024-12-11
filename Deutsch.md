@@ -178,11 +178,10 @@ service pihole-FTL start
 F&uuml;r mehr Informationen besuche <a href="https://cyberandi.tumblr.com/Smarthome">https://cyberandi.tumblr.com/Smarthome</a>
 </p>
 <hr>
-&copy; CyberAndi 2019-2023 
+&copy; CyberAndi 2019-2024 
 
-email: cyberandi@outlook.de<br>
+email: [programming@cyberandi.slmail.me](mailto:programming@cyberandi.slmail.me)<br>
 https://cyberandi.tumblr.com
-</hr>
 <p>
 <hr></hr>
 <p>
