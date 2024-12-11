@@ -171,7 +171,7 @@ service pihole-FTL start
   
   <li><h3>Option for Alternative 2 Pi_Hole- Konfiguration auf einer AVM FRITZ!Box mit passendem Einstellungen f&uuml;r IT-Sicherheit und Port-Listen</h3>
 <h4>Das <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/master/CyberSecurityBox.zip" target="_blank">Zip-File</a></h4> beinhaltet ein AVM FRITZ!Box-Export f&uuml;r FRITZ OS 6.80 und neuer. Dieser beinhaltet Firewall-Regeln f&uuml;r Amazon Alexa/Echo, Google Assistent, NAS, MS-Servers etc.<br><br>
-  <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/Schema.PNG" width="450px">
+  <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Schema.PNG" width="450px">
   </li>
 </ol></p>
 <p>
