@@ -1,17 +1,17 @@
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/CyberSecurityBox.jpg" alt="Logo" width="25%"> </img>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/CyberSecurityBox.jpg" alt="Logo" width="25%"> </img>
 # CyberSecurity-Box
-<h4>(inkl. Ad Blocker, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/unbound_logo.png" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7); padding: 0.15em 0.25em; height:1em" height="14px"> (DNS), <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tor-logo%402x.png" style="max-width: 100%;  padding: 0em; height:1em"  height="14px"> or optional with <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/pihole.png" style="max-width: 100%;  padding: 0em; height:1em"  height="14px"> Pi-Hole(incl. DB) and ntopng) </h4>
+<h4>(inkl. Ad Blocker, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/unbound_logo.png" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7); padding: 0.15em 0.25em; height:1em" height="14px"> (DNS), <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/tor-logo%402x.png" style="max-width: 100%;  padding: 0em; height:1em"  height="14px"> or optional with <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/pihole.png" style="max-width: 100%;  padding: 0em; height:1em"  height="14px"> Pi-Hole(incl. DB) and ntopng) </h4>
 <p>
-  First load the <b><a href="https://brave.com/download/" target="_blank"><img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/brave-logo-sans-text.svg" height="14px"></img> Brave-Browser</a></b> from the <a href="https://brave.com/" target="_blank">Brave-Website</a> 
+  First load the <b><a href="https://brave.com/download/" target="_blank"><img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/brave-logo-sans-text.svg" height="14px"></img> Brave-Browser</a></b> from the <a href="https://brave.com/" target="_blank">Brave-Website</a> 
 <p>
-<ol><li><h3>Alternative 1 - Installation on <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="20px" style="max-width: 100%; vertical-align: middle"></img>-Router(<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/AVM_logo.png" height="20px" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7);"></img> Fritz!Box, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/tplink-logo-white.svg" height="20px" style="max-width: 100%; vertical-align: middle"></img>, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/ASUS_logo.png" height="20px" style="max-width: 100%; vertical-align: middle"></img> etc.)</h3>
-  Go on <a href="https://openwrt.org/" target="_blank"> <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/openWRT.png" height="16px"></img>-Page</a> and download the <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> for your Router.
+<ol><li><h3>Alternative 1 - Installation on <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/openWRT.png" height="20px" style="max-width: 100%; vertical-align: middle"></img>-Router(<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/AVM_logo.png" height="20px" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7);"></img> Fritz!Box, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/tplink-logo-white.svg" height="20px" style="max-width: 100%; vertical-align: middle"></img>, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/ASUS_logo.png" height="20px" style="max-width: 100%; vertical-align: middle"></img> etc.)</h3>
+  Go on <a href="https://openwrt.org/" target="_blank"> <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/openWRT.png" height="16px"></img>-Page</a> and download the <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> for your Router.
 Please click before on <code>Customize installed packages and/or first boot script</code> and delete all items then insert <br><br>  
   <pre><code>ath10k-board-qca4019 ath10k-firmware-qca4019-ct base-files busybox ca-bundle dnsmasq-full dropbear firewall4 fstools kmod-ath10k-ct kmod-gpio-button-hotplug kmod-leds-gpio kmod-nft-offload kmod-usb-dwc3 kmod-usb-dwc3-qcom kmod-usb3 libc libgcc libustream-mbedtls logd mtd netifd nftables odhcp6c odhcpd-ipv6only opkg ppp ppp-mod-pppoe procd procd-seccomp procd-ujail uboot-envtools uci uclient-fetch urandom-seed urngd wpad-basic-mbedtls fritz-tffs fritz-caldata luci stubby tor tor-geoip unbound-daemon unbound-anchor unbound-control-setup unbound-host unbound-checkconf luci-app-unbound tc luci-app-qos luci-app-nft-qos nft-qos kmod-nls-cp437 kmod-nls-iso8859-1 nano wget curl openssh-sftp-server getdns drill bind-dig ca-certificates acme luci-app-acme php8-fpm php8-cgi mwan3 luci-app-mwan3 luci-app-uhttpd</code></pre>
   into the field <code>Installed Packages</code>.<br><br>
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/Make Firmware.gif" alt="Make Firmware" width="50%"> </img>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Make Firmware.gif" alt="Make Firmware" width="50%"> </img>
 <br><br>
-  <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//Firmware_Config.png" alt="select_packages" width="50%"> </img><br><br>
+  <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Firmware_Config.png" alt="select_packages" width="50%"> </img><br><br>
 And in the field <code>Script to run on first boot (uci-defaults)</code>:<br><br>
    <pre><code>uci set network.wan6.disabled='1'
 uci delete wireless.radio0.disabled
@@ -45,9 +45,9 @@ exit 0
 </code></pre>
 <br><br>
     Then press <code>Request Build</code>.<br><br>
-  <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//Request_build.png" alt="select_packages" width="50%"> </img>.<br><br>
+  <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Request_build.png" alt="select_packages" width="50%"> </img>.<br><br>
   Afterwards generate the File with <code>Kernel</code> and download it.<br><br>
-  <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5//generate_firmware.png" alt="select_packages" width="50%"> </img>
+  <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/generate_firmware.png" alt="select_packages" width="50%"> </img>
   <br><br>  After flushing use SSH or Putty for Installation and type the following code.<br><br>
   <pre><code>ssh [ip-address of OpenWRT]</code></pre>
   User: <i><b>root</b></i>
@@ -94,10 +94,10 @@ Else skip this Part and go to <a href="#afterreboot">Network-Overview </a>.<br><
   All of this have the WiFi-Password/-Key: <i><b>Cyber,Sec9ox</b></i><br><br>
   For each of this separated Networks you will have a <b>VLAN</b> on the Switch-/Output-Ethernet-Ports of the Router between <b>VLAN_ID 101</b> and <b>VLAN_ID 106</b>.
   <p>
-  You will find the Screenshots <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/README.md#screenshots">here</a>. 
+  You will find the Screenshots <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/README.md#screenshots">here</a>. 
   </li>
   
-  <li><h3>Alternative 2 - Installation CyberSecurity-Box ( <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/RaspBerry.png" height="20px" style="max-width: 100%; vertical-align: middle"></img> Raspberry-Pi)</h3>
+  <li><h3>Alternative 2 - Installation CyberSecurity-Box ( <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/RaspBerry.png" height="20px" style="max-width: 100%; vertical-align: middle"></img> Raspberry-Pi)</h3>
   You need a Raspberry Pi and a SD-Card with 8 GByte or more.
   Use a blank <b><a href="https://www.raspberrypi.org/downloads/raspbian/" target="_blank">Raspbian-SD-Card-Image</a></b> or 
   <b>CyberSecurityBox_2.img</b> is the Pi-Hole, UnBound and torrc with a ready-to-use Image.
@@ -169,14 +169,14 @@ service pihole-FTL start</code></pre>
   
   <li><h3>Option for Alternative 2 Pi_Hole - Configuration of the AVM FRITZ!Box with Presets for Security and Port-List</h3>
 <h4>This <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/master/CyberSecurityBox.zip" target="_blank">zip-File</a></h4> includes a AVM FRITZ!Box-Export-File for FRITZ OS 6.80 and above. It includes Firewall-Rules for Amazon Alexa/Echo, Google Assistens, NAS, MS-Servers etc.<br><br>
-  <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberAndi-Pi-Hole-5/Schema.PNG" width="450px"></img>
+  <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Schema.PNG" width="450px"></img>
   </li>
 </ol></p>
 <p>
 For more Information in german visit <a href="https://cyberandi.tumblr.com/Smarthome" target="_blank">https://cyberandi.tumblr.com/Smarthome</a>
 </p>
 <hr>
-&copy; CyberAndi 2019-2023 
+&copy; CyberAndi 2019-2024 
 
 email: cyberandi@outlook.de<br>
 https://cyberandi.tumblr.com
