@@ -65,17 +65,21 @@ Jetzt springe zur <a href="#afterreboot">Netzwer&uuml;bersicht</a>.
 <summary>Wurde der Code nicht bei <code>Script to run on first boot (uci-defaults)</code> eingef&uuml;gt, dann downloade das unten genannte Installationsscript. (F&uuml;r mehr Informationen &ouml;ffne hier). Es startet danach automatisch.</summary><br>Sonst &uuml;bersspringe diesen Bereich und gehe zur <a href="#afterreboot">Netzwerk&uuml;bersicht</a>.<br><br>
   <br>
   Lade das Installscript mit:<br><br>
- f&uuml;r OpenWRT Version 23.x.xx<br><br>
-  <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/openWRT23_install.sh && sh openWRT23_install.sh</code></pre>
+  f&uuml;r OpenWRT Version 23.x.xx<br><br>
+  <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/Install/openWRT23_install.sh && sh openWRT23_install.sh
+  </code></pre>
   <br>
   f&uuml;r OpenWRT Version 22.x.xx<br><br>
-  <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/openWRT22_install.sh && sh openWRT22_install.sh</code></pre>
+  <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/Install/openWRT22_install.sh && sh openWRT22_install.sh
+  </code></pre>
   <br>
-   f&uuml;r OpenWRT Version 21.x.xx<br><br>
-  <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/openWRT21_install.sh && sh openWRT21_install.sh</code></pre>
+  f&uuml;r OpenWRT Version 21.x.xx<br><br>
+  <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/Install/openWRT21_install.sh && sh openWRT21_install.sh
+  </code></pre>
   <br>
-   f&uuml;r OpenWRT Version 19.x.xx<br><br>
-  <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberAndi-Pi-Hole-5/openWRT19_install.sh && sh openWRT19_install.sh</code></pre>
+  f&uuml;r OpenWRT Version 19.x.xx<br><br>
+  <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/Install/openWRT19_install.sh && sh openWRT19_install.sh
+  </code></pre>
   herunter und es startet gleich automatisch. <br> <br> Jetzt erscheinen einige Fragen zu Deinem Netzwerk und Deinen Ger&auml;ten.  <b>Achtung: Alle Parameter werden ben&ouml;tigt !!</b>.
   <p>
  <img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=489px></details>
@@ -83,8 +87,8 @@ Jetzt springe zur <a href="#afterreboot">Netzwer&uuml;bersicht</a>.
    <li><h3 id="afterreboot">Nach dem Reboot hast Du folgende Netzwerke angelegt:</h3><br><br>
     <ul>
     <li><b>REPEATER</b> f&uuml;r interne Kommunikation zwischen Router und Repeater auf allen oben angelegten Netzwerken.</li>
-      <li><b>VOICE</b> f&uuml;r Amazon Alexa, Google Assistent oder andere Spachassistenten</li>
-  <li><b>CONTROL</b> f&uuml;r IR/RF-Steuerung wie z. B. Logitech Harmony, Broadlink etc. </li> 
+    <li><b>VOICE</b> f&uuml;r Amazon Alexa, Google Assistent oder andere Spachassistenten</li>
+    <li><b>CONTROL</b> f&uuml;r IR/RF-Steuerung wie z. B. Logitech Harmony, Broadlink etc. </li> 
     <li><b>HCONTROL</b> f&uuml;r Homeautomation oder Smarthome (Heizung, Klimaanlagen, T&uuml;r-, Fenster-Kontakte, smarte Stromschalter etc.)</li>
     <li><b>ENTERTAIN</b> f&uuml;r TVs, PlayStation, X-Box, Mediaplayer, DVD-Player und BlueRay-Player etc.</li>
     <li><b>DMZ</b> f&uuml;r NAS, Netzwerk-Festplatten, PLEX-Server, UPNP/DLNA-Servers, Datenbank-Server, Mail-Server und Web-Server etc.</li>
