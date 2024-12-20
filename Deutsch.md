@@ -1,4 +1,4 @@
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/CyberSecurityBox.jpg" alt="Logo" width="25%"><br>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Screenshot_CyberSecBox.png" alt="Logo" width="25%"><br>
 # CyberSecurity-Box 
 <h4>(inkl. Ad Blocker, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/unbound_logo.png" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7); padding: 0.15em 0.25em; height:1em" height="16px"></img> (DNS), <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/tor-logo%402x.png" style="max-width: 100%;  padding: 0em; height:1em"  height="16px"> oder optional mit <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/pihole.png" style="max-width: 100%;  padding: 0em; height:1em"  height="16px"> Pi-Hole(incl. DB) und ntopng) </h4>
 <p>
