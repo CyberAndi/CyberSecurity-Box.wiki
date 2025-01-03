@@ -13,36 +13,7 @@ Please click before on <code>Customize installed packages and/or first boot scri
 <br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Firmware_Config.png" alt="select_packages" width="50%"> </img><br><br>
 And in the field <code>Script to run on first boot (uci-defaults)</code>:<br><br>
-   <pre><code>uci set network.wan6.disabled='1'
-uci delete wireless.radio0.disabled
-uci delete wireless.radio1.disabled
-uci set uhttpd.main.index_page='index.php'
-uci set uhttpd.main.interpreter='.php=/usr/bin/php-cgi'
-uci commit && reload_config
-service network Restart & wait 
-wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/customize_firmware.sh -P /root/ && sh /root/customize_firmware.sh & wait
-service network restart
-	cat << EOF > /etc/rc.local
-		if [ ! -f /root/openWRT23_install.sh ]
-			then
-        			rm /www/index.html
-	  			wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/customize_firmware.sh -P /root/ && sh /root/customize_firmware.sh & wait
-				wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/openWRT23_install.sh -P /root/
-	  			wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/index.php -P /www/
-			else
-				rm /root/*.sh
-		fi
-		if [ ! -f /root/run ] 
-			then
-                		echo $(date) > /root/run
-                		exit 0
-		fi
-		rm /etc/rc.local
-		echo "<?php phpinfo(); ?>" > /www/phpinfo.php
-		echo "exit 0" > /etc/rc.local
-	EOF
-exit 0
-</code></pre>
+   <pre><code>echo 'start '$(date) > /root/firstboot && uci set network.wan6.disabled='1' && processes=$(uci commit && reload_config) && wait $processesss  && processes1=$(/etc/init.d/network restart) && sleep 30 && echo 'starting..' > /root/wget_start && wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/customize_firmware.sh -P /root/ && sh /root/customize_firmware.sh && echo 'end '$(date) > /root/end && exit 0 </code></pre>
 <br><br>
     Then press <code>Request Build</code>.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Request_build.png" alt="select_packages" width="50%"> </img>.<br><br>
