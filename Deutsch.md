@@ -13,8 +13,7 @@
 <br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Firmware_Config.png" alt="select_packages" width="50%"> </img><br><br>
 Und in das Feld <code>Script to run on first boot (uci-defaults)</code> den folgenden Code<br><br>
-   <pre><code>echo 'start '$(date) > /root/firstboot && uci set network.wan6.disabled='1' && processes=$(uci commit && reload_config) && wait $processesss  && processes1=$(/etc/init.d/network restart) && sleep 30 && echo 'starting..' > /root/wget_start && wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/customize_firmware.sh -P /root/ && sh /root/customize_firmware.sh && echo 'end '$(date) > /root/end</code></pre>
- einfügen.<br><br>
+   <pre><code>echo 'start '$(date) > /root/firstboot && uci set network.wan6.disabled='1' && processes=$(uci commit && reload_config) && wait $processesss  && processes1=$(/etc/init.d/network restart) && sleep 30 && echo 'starting..' > /root/wget_start && wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/customize_firmware.sh -P /root/ && sh /root/customize_firmware.sh && echo 'end '$(date) > /root/end && exit 0</code></pre> einfügen.<br><br>
     Dann generiere mit <code>Request Build</code> die Firmware.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Request_build.png" alt="select_packages" width="50%"> </img>.<br><br>
   Danach lade mit <code>Kernel</code> die Datei runter.<br><br>
