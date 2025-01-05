@@ -36,7 +36,8 @@ Und in das Feld <code>Script to run on first boot (uci-defaults)</code> den folg
   Bitte notiere es Dir an einer sicheren Stelle. <i><b>newpassword</b></i>.<br><br>
 Jetzt springe zur <a href="#afterreboot">Netzwer&uuml;bersicht</a>.
 <br><br><details>
-<summary>Wurde der Code nicht bei <code>Script to run on first boot (uci-defaults)</code> eingef&uuml;gt, dann downloade das unten genannte Installationsscript. (F&uuml;r mehr Informationen &ouml;ffne hier). Es startet danach automatisch.</summary><br>Sonst &uuml;bersspringe diesen Bereich und gehe zur <a href="#afterreboot">Netzwerk&uuml;bersicht</a>.<br><br>
+<summary>Wurde der Code nicht bei <code>Script to run on first boot (uci-defaults)</code> eingef&uuml;gt, dann downloade das unten genannte Installationsscript. (F&uuml;r mehr Informationen &ouml;ffne hier). Es startet danach automatisch.</summary>
+<br>Sonst &uuml;bersspringe diesen Bereich und gehe zur <a href="#afterreboot">Netzwerk&uuml;bersicht</a>.<br><br>
   <br>
   Lade das Installscript mit:<br><br>
   f&uuml;r OpenWRT Version 23.x.xx<br><br>
@@ -54,9 +55,10 @@ Jetzt springe zur <a href="#afterreboot">Netzwer&uuml;bersicht</a>.
   f&uuml;r OpenWRT Version 19.x.xx<br><br>
   <pre><code>wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/Install/openWRT19_install.sh && sh openWRT19_install.sh
   </code></pre>
-  herunter und es startet gleich automatisch. <br> <br> Jetzt erscheinen einige Fragen zu Deinem Netzwerk und Deinen Ger&auml;ten.  <b>Achtung: Alle Parameter werden ben&ouml;tigt !!</b>.
-  <p>
- <img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=489px></details>
+  herunter und es startet gleich automatisch. <br> <br> Jetzt erscheinen einige Fragen zu Deinem Netzwerk und Deinen Ger&auml;ten.  <b>Achtung: Alle Parameter werden ben&ouml;tigt !!</b>.<br>
+  <p> </p>
+<p>
+ <img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=489px> </details></p>
   <p></li>
    <li><h3 id="afterreboot">Nach dem Reboot hast Du folgende Netzwerke angelegt:</h3><br><br>
     <ul>
@@ -68,9 +70,9 @@ Jetzt springe zur <a href="#afterreboot">Netzwer&uuml;bersicht</a>.
     <li><b>DMZ</b> f&uuml;r NAS, Netzwerk-Festplatten, PLEX-Server, UPNP/DLNA-Servers, Datenbank-Server, Mail-Server und Web-Server etc.</li>
     <li><b>INET</b> f&uuml;r Clients/PCs mit Zugang zum .onion- und Tor-Netzwerk</li>
     <li><b>GUEST</b> nur f&uuml;r Deine G&auml;ste</li>
-  </ul><br>
+    </ul><br>
   Alle WLAN-Netze haben folgendes WiFi-Passwort/-Key: <i><b>Cyber,Sec9ox</b></i><br><br>
-  Alle diese separaten Subnetze haben ein eigenes <b>VLAN (Virtuelles LAN)</b>, welches jeweils einen eigenen Ethernet-Port am Router besitzen. Die VLAN-IDs liegen jeweils zwischen <b>VLAN_ID 101</b> und <b>VLAN_ID 106</b>. 
+  Jedes dieser separaten Subnetze hat ein eigenes <b>VLAN (Virtuelles LAN)</b>, welches auch einen eigenen Ethernet-Port am Router besitzen. Die VLAN-IDs liegen jeweils zwischen <b>VLAN_ID 101</b> und <b>VLAN_ID 106</b>. 
   <p>
   Die passenden Screenshots befinden sich <a href="https://github.com/CyberAndi/CyberSecurity-Box/wiki/Deutsch#screenshots">hier</a>. 
   </li>
