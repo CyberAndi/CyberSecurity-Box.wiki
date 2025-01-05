@@ -1,19 +1,24 @@
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/csb_logo_neu.svg" alt="Logo" width="25%"><br>
-# CyberSecurity-Box 
-<h4>(inkl. Ad Blocker, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/unbound_logo.png" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7); padding: 0.15em 0.25em; height:1em" height="16px"></img> (DNS), <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/tor-logo%402x.png" style="max-width: 100%;  padding: 0em; height:1em"  height="16px"> oder optional mit <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/pihole.png" style="max-width: 100%;  padding: 0em; height:1em"  height="16px"> Pi-Hole(incl. DB) und ntopng) </h4>
+<head>
+<base href="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/">
+<meta name="google-site-verification" content="puDJPKt82mah02UkmE5ThtOtTU-B1gTDxL5i85x9wSI" />
+</head>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/csb_logo_neu.svg" alt="Logo" width="300px">
+<h1>CyberSecurity-Box</h1>
+<h4>(inkl. Ad Blocker, <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/unbound_logo.png" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7); padding: 0.15em 0.25em; height:1em" height="14px"> (DNS), <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/tor-logo%402x.png" style="max-width: 100%;  padding: 0em; height:1em" height="14px"> Tor optional <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/pihole.png" style="max-width: 100%;  padding: 0em; height:1em" height="14px"> Pi-Hole (incl. DB) and ntopng) </h4>
+
+<h4><a href="https://github.com/CyberAndi/CyberSecurity-Box/wiki/Deutsch"><img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/de.gif" style="width:20px;  padding: 0em; height:1em" height="14px"></a><a href="https://github.com/CyberAndi/CyberSecurity-Box/wiki/Deutsch">&nbsp; F&uuml;r Deutsch / For German</a></h4>
 <p>
-  Lade zuerst den <b><a href="https://brave.com/download/" target="_blank"><img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/brave-logo-sans-text.svg" height="14px"> Brave-Browser</a></b> von der <a href="https://brave.com/" target="_blank">Brave-Website</a> 
-<p>
-<ol>
-<li><h3>Alternative 1 - Installation auf einem <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/openWRT.png" height="20px" style="max-width: 100%; vertical-align: middle">-Router(<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/AVM_logo.png" height="20px" style="max-width: 100%; vertical-align: middle; background-color: rgba(230,230,230,0.7)"> Fritz!Box, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/tplink-logo-white.svg" height="20px" style="max-width: 100%; vertical-align: middle">, <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/ASUS_logo.png" height="20px" style="max-width: 100%; vertical-align: middle"> etc.)</h3>
-  Gehe zur <a href="https://openwrt.org/" target="_blank"> <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/openWRT.png" height="14px"> -Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> Deines Routermodels runter. Zuvor clicke auf <code>Customize installed packages and/or first boot script</code> und l&ouml;sche den gesamten Inhalt. Danach f&uuml;ge <br><br>  
-  <pre><code>ath10k-board-qca4019 ath10k-firmware-qca4019-ct base-files busybox ca-bundle dnsmasq-full dropbear firewall4 fstools kmod-ath10k-ct kmod-gpio-button-hotplug kmod-leds-gpio kmod-nft-offload kmod-usb-dwc3 kmod-usb-dwc3-qcom kmod-usb3 libc libgcc libustream-mbedtls logd mtd netifd nftables odhcp6c odhcpd-ipv6only opkg ppp ppp-mod-pppoe procd procd-seccomp procd-ujail uboot-envtools uci uclient-fetch urandom-seed urngd wpad-basic-mbedtls fritz-tffs fritz-caldata luci stubby tor tor-geoip unbound-daemon unbound-anchor unbound-control-setup unbound-host unbound-checkconf luci-app-unbound tc luci-app-qos luci-app-nft-qos nft-qos kmod-nls-cp437 kmod-nls-iso8859-1 nano wget curl openssh-sftp-server getdns drill bind-dig ca-certificates acme luci-app-acme php8-fpm php8-cgi mwan3 luci-app-mwan3 luci-app-uhttpd</code></pre>
-  in das Feld <code>Installed Packages</code> ein.<br><br>
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Make Firmware.gif" alt="Make Firmware" width="50%"> </img>
+  Lade zuerst den <b><a href="https://brave.com/download/" target="_blank"><img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/brave-logo-sans-text.svg" style="max-width: 100%; vertical-align: middle; padding: 0em; height:1em" height="14px"> Brave-Browser </a> </b> von der <a href="https://brave.com/" target="_blank">Brave-Website </a>.<br><br>
+F&uuml;r die Installation auf dem Raspberry-Pi gehe zu <b><a href="#raspi"> Alternative 2 </a></b>.	
+<ol><h3><li>Alternative 1 - Installation auf einem <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box//wiki_pic/openWRT.png" style="max-width: 100%; vertical-align: middle; padding: 0em; height:1em" height="20px">-Router( <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/AVM_logo.png" style="max-width: 100%; vertical-align: middle; padding: 0.15em 0.25em; height:1em; background-color: rgba(230,230,230,0.7);" height="20px" alt="AVM"> Fritz!Box, <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/tplink-logo-white.svg" style="max-width: 100%; vertical-align: middle; padding: 0em; height:1em" height="20px" alt="tp-link">, <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/ASUS_logo.png" style="max-width: 100%; vertical-align: middle; padding: 0em; height:1em" height="20px" alt="ASUS"> etc.)</li> </h3>
+  Gehe zur <a href="https://openwrt.org/" target="_blank"><img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/openWRT.png" style="max-width: 100%; vertical-align: middle; padding: 0em; height:1em" height="20px"> -Seite</a> und lade die passende <b><a href="https://firmware-selector.openwrt.org/" target="_blank">Firmware</a></b> Deines Routermodels runter. Zuvor klicke auf <code>Customize installed packages and/or first boot script</code> und l&ouml;sche nur <pre>dsnamasq</pre> aus diesem Feld. Und danach f&uuml;ge am Ende der Eintr&auml;ge folgende <br><br>  
+<pre><code>ca-bundle dnsmasq-full stubby tor tor-geoip unbound-daemon unbound-anchor unbound-control-setup unbound-host unbound-checkconf luci-app-unbound tc luci-app-qos luci-app-nft-qos nft-qos kmod-nls-cp437 kmod-nls-iso8859-1 nano wget curl openssh-sftp-server getdns drill bind-dig ca-certificates acme luci-app-acme php8-fpm php8-cgi mwan3 luci-app-mwan3</code></pre>
+ Packete in das Feld <code>Installed Packages</code> ein.<br><br>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/Make Firmware.gif" alt="Make Firmware" width="50%"> 
 <br><br>
-  <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Firmware_Config.png" alt="select_packages" width="50%"> </img><br><br>
+  <img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/Firmware_Config.png" alt="select_packages" width="50%"> <br><br>
 Und in das Feld <code>Script to run on first boot (uci-defaults)</code> den folgenden Code<br><br>
-   <pre><code>echo 'start '$(date) > /root/firstboot && uci set network.wan6.disabled='1' && processes=$(uci commit && reload_config) && wait $processesss  && processes1=$(/etc/init.d/network restart) && sleep 30 && echo 'starting..' > /root/wget_start && wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/customize_firmware.sh -P /root/ && sh /root/customize_firmware.sh && echo 'end '$(date) > /root/end && exit 0</code></pre> einfügen.<br><br>
+   <pre><code>echo 'start '$(date) > /root/firstboot && uci set network.wan6.disabled='1' && processes=$(uci commit && reload_config) && wait $processesss  && processes1=$(/etc/init.d/network restart) && sleep 30 && echo 'starting..' > /root/wget_start && wget https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/customize_firmware.sh -P /root/ && sh /root/customize_firmware.sh && echo 'end '$(date) > /root/end && exit 0 </code></pre> einfügen.<br><br>
     Dann generiere mit <code>Request Build</code> die Firmware.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Request_build.png" alt="select_packages" width="50%"> </img>.<br><br>
   Danach lade mit <code>Kernel</code> die Datei runter.<br><br>
@@ -87,7 +92,7 @@ Jetzt springe zur <a href="#afterreboot">Netzwer&uuml;bersicht</a>.
   <pre><code>sudo su
 apt-get update
 apt-get upgrade -y</code></pre>
-  <ul>
+  <ol>
     <li>
 <h4>Tippe zur Installation</h4>
      <pre><code>apt-get install tor unbound privoxy ntopng postfix iptables-persistent netfilter-persistent -y
@@ -140,9 +145,9 @@ service unbound start
 service pihole-FTL start
     </code></pre>
    </li>
-  </ul>
-  
-  <li><h3>Option for Alternative 2 Pi_Hole- Konfiguration auf einer AVM FRITZ!Box mit passendem Einstellungen f&uuml;r IT-Sicherheit und Port-Listen</h3>
+  </ol>
+ 
+  <li><h3>Option f&uuml;r Alternative 2 Pi_Hole- Konfiguration auf einer AVM FRITZ!Box mit passendem Einstellungen f&uuml;r IT-Sicherheit und Port-Listen</h3>
 <h4>Das <a href="https://github.com/CyberAndi/CyberSecurity-Box/blob/master/CyberSecurityBox.zip" target="_blank">Zip-File</a></h4> beinhaltet ein AVM FRITZ!Box-Export f&uuml;r FRITZ OS 6.80 und neuer. Dieser beinhaltet Firewall-Regeln f&uuml;r Amazon Alexa/Echo, Google Assistent, NAS, MS-Servers etc.<br><br>
   <img src="https://github.com/CyberAndi/CyberSecurity-Box/blob/CyberSecurity-Box/wiki_pic/Schema.PNG" width="450px">
   </li>
@@ -151,45 +156,47 @@ service pihole-FTL start
 F&uuml;r mehr Informationen besuche <a href="https://cyberandi.tumblr.com/Smarthome">https://cyberandi.tumblr.com/Smarthome</a>
 </p>
 <hr>
-&copy; CyberAndi 2019-2024 
+
+&copy; CyberAndi 2019-2024
 
 email: [programming@cyberandi.slmail.me](mailto:programming@cyberandi.slmail.me)<br>
 https://cyberandi.tumblr.com
 <p>
-<hr></hr>
+<hr>
 <p>
 <h3>Screenshots</h3>
 <p>
-<img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" width=50%>
+<img src="https://user-images.githubusercontent.com/46010442/127338090-c8fa4a0c-c2ec-4e62-938e-9c5b6320bd41.jpg" alt="Set Parameters" width="50%">
 <p>
-  <img src="https://user-images.githubusercontent.com/46010442/133788783-9ef6d6c9-4428-4bb1-9971-ddb40f524e4b.png"  width=50%>
- <p>
- <img src="https://user-images.githubusercontent.com/46010442/133788864-be55d84f-47d3-44b9-9134-31b903ff1938.png"  width=50%>
- <p>
- <img src="https://user-images.githubusercontent.com/46010442/133788889-e6e42258-6f8d-4d8b-a3f3-2d557e490531.png"  width=50%>
+<img src="https://user-images.githubusercontent.com/46010442/133788783-9ef6d6c9-4428-4bb1-9971-ddb40f524e4b.png" alt="Login Page" width="50%">
 <p>
- <img src="https://user-images.githubusercontent.com/46010442/133786871-56b38494-6326-4194-8e37-1f62a4b30d9d.png"  width=50%>
+<img src="https://user-images.githubusercontent.com/46010442/133788864-be55d84f-47d3-44b9-9134-31b903ff1938.png" alt="Overview" width="50%">
 <p>
- <img src="https://user-images.githubusercontent.com/46010442/133786876-76f2cf7d-5fe4-4a64-81a5-66d1333a52ec.png"  width=50%>
- <p>
- <img src="https://user-images.githubusercontent.com/46010442/133786879-ebaed5be-1853-48c2-b3fa-dc22966e454f.png"  width=50%>
- <p>
- <img src="https://user-images.githubusercontent.com/46010442/133790948-5b2b2d82-c296-4484-831b-9527ed791ba9.png"  width=50%> 
- <p>
- <img src="https://user-images.githubusercontent.com/46010442/133790213-459364b2-5120-491f-8db4-7b009f8ed46b.png"  width=50%>
- <p> 
-<img src="https://user-images.githubusercontent.com/46010442/133786886-1caf75ce-e220-40d3-adcb-980bf081a8a9.png"  width=50%>
+<img src="https://user-images.githubusercontent.com/46010442/133788889-e6e42258-6f8d-4d8b-a3f3-2d557e490531.png" alt="Overview 2" width="50%">
 <p>
-<img src="https://user-images.githubusercontent.com/46010442/133786890-071828fc-80dd-4ce6-ab08-15ce47c9f000.png"  width=50%>
+<img src="https://user-images.githubusercontent.com/46010442/133786871-56b38494-6326-4194-8e37-1f62a4b30d9d.png" width="50%">
 <p>
-<img src="https://user-images.githubusercontent.com/46010442/133786902-e4167664-97dc-4a85-a491-0698f349a572.png"  width=50%>
+<img src="https://user-images.githubusercontent.com/46010442/133786876-76f2cf7d-5fe4-4a64-81a5-66d1333a52ec.png" width="50%">
+<p>
+<img src="https://user-images.githubusercontent.com/46010442/133786879-ebaed5be-1853-48c2-b3fa-dc22966e454f.png" width="50%">
+<p>
+<img src="https://user-images.githubusercontent.com/46010442/133790948-5b2b2d82-c296-4484-831b-9527ed791ba9.png" width="50%"> 
+<p>
+<img src="https://user-images.githubusercontent.com/46010442/133790213-459364b2-5120-491f-8db4-7b009f8ed46b.png" width="50%">
 <p> 
-<img src="https://user-images.githubusercontent.com/46010442/133786905-74f2d27a-8813-46a1-b4f9-bd415abbe14a.png"  width=50%>
+<img src="https://user-images.githubusercontent.com/46010442/133786886-1caf75ce-e220-40d3-adcb-980bf081a8a9.png" width="50%">
 <p>
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/d3fcdc8a-b8f0-4531-bca4-b7e9831a020b.png" width=50%>
+<img src="https://user-images.githubusercontent.com/46010442/133786890-071828fc-80dd-4ce6-ab08-15ce47c9f000.png" width="50%">
 <p>
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/282b4391-3a9e-4efe-8b8a-73efd6b22dc0.png" width=50%>
+<img src="https://user-images.githubusercontent.com/46010442/133786902-e4167664-97dc-4a85-a491-0698f349a572.png" width="50%">
+<p> 
+<img src="https://user-images.githubusercontent.com/46010442/133786905-74f2d27a-8813-46a1-b4f9-bd415abbe14a.png" width="50%">
 <p>
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/5b502b53-1cea-4024-afc5-3847ac6cccca.png" width=50%>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/263396213-d3fcdc8a-b8f0-4531-bca4-b7e9831a020b.jpeg" width="50%">
 <p>
-<img src="https://github.com/CyberAndi/CyberSecurity-Box/assets/46010442/3906e52e-3e02-47ae-9b61-ecb9e498955b.png" width=50%>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/263396269-5b502b53-1cea-4024-afc5-3847ac6cccca.jpeg" width="50%">
+<p>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/263396319-282b4391-3a9e-4efe-8b8a-73efd6b22dc0.jpeg" width="50%">
+<p>
+<img src="https://github.com/CyberAndi/CyberSecurity-Box/raw/CyberSecurity-Box/wiki_pic/263396364-3906e52e-3e02-47ae-9b61-ecb9e498955b.jpeg" width="50%">
+<p>
